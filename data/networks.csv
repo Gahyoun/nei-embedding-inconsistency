@@ -1,0 +1,166 @@
+network,group,category,region,N,E,edge_length,source_key
+ca-sandi auths,non-road,Collaboration,,81,119,unit,nr
+ca-netscience,non-road,Collaboration,,352,707,unit,nr
+ca-GrQc,non-road,Collaboration,,4057,13414,unit,nr
+ca-Erdos992,non-road,Collaboration,,5026,7455,unit,nr
+inf-USAir97,non-road,Infrastructure,,332,2126,w,nr
+inf-euroroad,non-road,Infrastructure,,1039,1305,unit,nr
+fb-pages-food,non-road,Social,,620,2091,unit,rozemberczki2019gemsec
+soc-hamsterster,non-road,Social,,2000,16096,unit,soc-hamsterster
+fb-pages-tvshow,non-road,Social,,3892,17238,unit,nr
+soc-advogato,non-road,Social,,5054,39374,unit,massa2009bowling
+fb-pages-politician,non-road,Social,,5908,41705,unit,rozemberczki2019gemsec
+fb-pages-government,non-road,Social,,7057,89429,unit,rozemberczki2019gemsec
+soc-wiki-elec,non-road,Social,,7066,100726,unit,nr
+Chilean grid (reduced),non-road,Power,,218,527,unit,kim2018chile
+Chilean grid (no tap),non-road,Power,,280,358,line_length,kim2018chile
+Chilean grid (with tap),non-road,Power,,304,384,line_length,kim2018chile
+US airports (2010),non-road,Transportation,,1572,17214,1/w,opsahl2011anchorage
+Openflights airports (2010),non-road,Transportation,,2905,15645,1/w,opsahl2011anchorage
+Global air network (2023),non-road,Transportation,,3231,18905,1/w,nr
+bio-celegans,non-road,Biological,,453,2025,unit,nr
+bio-SC-LC,non-road,Biological,,1999,20447,1/w,nr
+bio-WormNet-v3,non-road,Biological,,2274,78327,unit,cho2014wormnet
+bio-DM-CX,non-road,Biological,,4032,76712,1/w,nr
+bn-mouse-vis-cortex-2,non-road,Brain,,193,213,unit,bock2011network
+bn-mouse-brain-1,non-road,Brain,,213,16089,unit,nr
+bn-macaque-rhesus-1,non-road,Brain,,242,3054,unit,nr
+bn-mouse-kasthuri-v4,non-road,Brain,,987,1535,unit,kasthuri2015saturated
+bn-mouse-retina-1,non-road,Brain,,1076,90811,unit,nr
+bn-fly-drosophila-1,non-road,Brain,,1770,8905,unit,takemura2013visual
+ENZYMES-g297,non-road,Chemistry,,121,149,unit,borgwardt2005protein
+ENZYMES-g295,non-road,Chemistry,,123,139,unit,borgwardt2005protein
+ENZYMES-g296,non-road,Chemistry,,125,141,unit,borgwardt2005protein
+eco-foodweb-baydry,non-road,Ecology,,128,2106,unit,nr
+eco-foodweb-baywet,non-road,Ecology,,128,2075,unit,nr
+econ-mbeacxc,non-road,Economic,,487,41686,1/w,davis2011university
+econ-psmigr1,non-road,Economic,,3140,410781,1/w,davis2011university
+socfb-Caltech36,non-road,Social,,762,16651,unit,traud2012social
+socfb-Williams40,non-road,Social,,2788,112985,unit,traud2012social
+socfb-Mich67,non-road,Social,,3745,81901,unit,traud2012social
+socfb-MIT,non-road,Social,,6402,251230,unit,traud2012social
+socfb-Dartmouth6,non-road,Social,,7677,304065,unit,traud2012social
+socfb-Duke14,non-road,Social,,9885,506437,unit,traud2012social
+ia-infect-hyper,non-road,Interaction,,113,2196,unit,isella2011what
+ia-radoslaw-email,non-road,Interaction,,167,3250,unit,michalski2011matching
+ia-primary-school,non-road,Interaction,,242,8317,unit,stehle2011high
+ia-email-univ,non-road,Interaction,,1133,5451,unit,nr
+ia-reality,non-road,Interaction,,6809,7680,unit,eagle2006reality
+power-eris1176,non-road,Power,,1174,8687,unit,davis2011university
+power-US-Grid,non-road,Power,,4941,6594,unit,watts1998collective
+power-bcspwr10,non-road,Power,,5300,8271,unit,davis2011university
+rt-twitter-copen,non-road,Retweet,,761,1029,unit,nr
+rt-occupywallst,non-road,Retweet,,3609,3829,unit,nr
+rt-tcot,non-road,Retweet,,4546,5500,unit,nr
+rt-libya,non-road,Retweet,,5066,5539,unit,nr
+rt-mittromney,non-road,Retweet,,7974,8533,unit,nr
+rt-lolgop,non-road,Retweet,,9763,10073,unit,nr
+soc-wiki-Vote,non-road,Social,,889,2914,unit,leskovec2010signed
+tech-routers-rf,non-road,Technological,,2113,6632,unit,nr
+tech-WHOIS,non-road,Technological,,7476,56943,unit,nr
+web-polblogs,non-road,Web,,643,2280,unit,adamic2005political
+web-edu,non-road,Web,,3031,6474,unit,nr
+web-EPA,non-road,Web,,4253,8896,unit,nr
+web-spam,non-road,Web,,4767,37375,unit,nr
+Shenzhen,road,Road,Asia,93,106,great_circle_km,PhysRevLett.108.128701
+Wuhan,road,Road,Asia,117,156,great_circle_km,PhysRevLett.108.128701
+Guangzhou,road,Road,Asia,159,189,great_circle_km,PhysRevLett.108.128701
+Jakarta,road,Road,Asia,232,291,great_circle_km,PhysRevLett.108.128701
+Dhaka,road,Road,Asia,300,310,great_circle_km,PhysRevLett.108.128701
+Karachi,road,Road,Asia,316,419,great_circle_km,PhysRevLett.108.128701
+Delhi,road,Road,Asia,405,482,great_circle_km,PhysRevLett.108.128701
+Tehran,road,Road,Asia,435,638,great_circle_km,PhysRevLett.108.128701
+Mumbai,road,Road,Asia,507,727,great_circle_km,PhysRevLett.108.128701
+Nagoya,road,Road,Asia,566,947,great_circle_km,PhysRevLett.108.128701
+Osaka,road,Road,Asia,676,1029,great_circle_km,PhysRevLett.108.128701
+Beijing,road,Road,Asia,678,898,great_circle_km,PhysRevLett.108.128701
+Seoul,road,Road,Asia,716,1036,great_circle_km,PhysRevLett.108.128701
+Manila,road,Road,Asia,733,1027,great_circle_km,PhysRevLett.108.128701
+Bangkok,road,Road,Asia,854,1084,great_circle_km,PhysRevLett.108.128701
+Taipei,road,Road,Asia,1014,1587,great_circle_km,PhysRevLett.108.128701
+Hong Kong,road,Road,Asia,1112,1479,great_circle_km,PhysRevLett.108.128701
+Tokyo,road,Road,Asia,1253,1958,great_circle_km,PhysRevLett.108.128701
+Kolkata,road,Road,Asia,1426,1856,great_circle_km,PhysRevLett.108.128701
+Shanghai,road,Road,Asia,2378,3012,great_circle_km,PhysRevLett.108.128701
+Kano,road,Road,Africa,43,46,great_circle_km,PhysRevLett.108.128701
+Abidjan,road,Road,Africa,224,284,great_circle_km,PhysRevLett.108.128701
+Alexandria,road,Road,Africa,235,294,great_circle_km,PhysRevLett.108.128701
+Pretoria,road,Road,Africa,238,334,great_circle_km,PhysRevLett.108.128701
+Lagos,road,Road,Africa,305,396,great_circle_km,PhysRevLett.108.128701
+Accra,road,Road,Africa,317,389,great_circle_km,PhysRevLett.108.128701
+Kinshasa,road,Road,Africa,372,598,great_circle_km,PhysRevLett.108.128701
+Ibadan,road,Road,Africa,399,458,great_circle_km,PhysRevLett.108.128701
+Dar Es Salaam,road,Road,Africa,417,622,great_circle_km,PhysRevLett.108.128701
+Addis Ababa,road,Road,Africa,433,594,great_circle_km,PhysRevLett.108.128701
+Johannesburg,road,Road,Africa,436,660,great_circle_km,PhysRevLett.108.128701
+Luanda,road,Road,Africa,467,571,great_circle_km,PhysRevLett.108.128701
+Durban,road,Road,Africa,477,684,great_circle_km,PhysRevLett.108.128701
+Khartoum,road,Road,Africa,524,832,great_circle_km,PhysRevLett.108.128701
+Algiers,road,Road,Africa,592,717,great_circle_km,PhysRevLett.108.128701
+Casablanca,road,Road,Africa,639,879,great_circle_km,PhysRevLett.108.128701
+Dakar,road,Road,Africa,664,969,great_circle_km,PhysRevLett.108.128701
+Cairo,road,Road,Africa,720,1022,great_circle_km,PhysRevLett.108.128701
+Nairobi,road,Road,Africa,745,946,great_circle_km,PhysRevLett.108.128701
+Cape Town,road,Road,Africa,1042,1466,great_circle_km,PhysRevLett.108.128701
+Tunis,road,Road,Africa,1731,2182,great_circle_km,PhysRevLett.108.128701
+Lyon,road,Road,Europe,434,663,great_circle_km,PhysRevLett.108.128701
+Marseille,road,Road,Europe,594,818,great_circle_km,PhysRevLett.108.128701
+Naples,road,Road,Europe,647,873,great_circle_km,PhysRevLett.108.128701
+Bucharest,road,Road,Europe,714,952,great_circle_km,PhysRevLett.108.128701
+Budapest,road,Road,Europe,899,1308,great_circle_km,PhysRevLett.108.128701
+Barcelona,road,Road,Europe,1101,1652,great_circle_km,PhysRevLett.108.128701
+Sofia,road,Road,Europe,1241,1919,great_circle_km,PhysRevLett.108.128701
+Milan,road,Road,Europe,1354,1722,great_circle_km,PhysRevLett.108.128701
+Vienna,road,Road,Europe,1539,2041,great_circle_km,PhysRevLett.108.128701
+Rome,road,Road,Europe,1672,2138,great_circle_km,PhysRevLett.108.128701
+Valencia,road,Road,Europe,1748,2372,great_circle_km,PhysRevLett.108.128701
+Hamburg,road,Road,Europe,1862,2375,great_circle_km,PhysRevLett.108.128701
+Madrid,road,Road,Europe,1939,2534,great_circle_km,PhysRevLett.108.128701
+Warsaw,road,Road,Europe,2031,2557,great_circle_km,PhysRevLett.108.128701
+Prague,road,Road,Europe,2116,2491,great_circle_km,PhysRevLett.108.128701
+London,road,Road,Europe,2217,2855,great_circle_km,PhysRevLett.108.128701
+Berlin,road,Road,Europe,2418,3077,great_circle_km,PhysRevLett.108.128701
+Brussels,road,Road,Europe,3123,4101,great_circle_km,PhysRevLett.108.128701
+Paris,road,Road,Europe,3368,3925,great_circle_km,PhysRevLett.108.128701
+Munich,road,Road,Europe,3870,5214,great_circle_km,PhysRevLett.108.128701
+Recife,road,Road,LatinAmerica,74,82,great_circle_km,PhysRevLett.108.128701
+Maracaibo,road,Road,LatinAmerica,243,364,great_circle_km,PhysRevLett.108.128701
+Rio de Janeiro,road,Road,LatinAmerica,279,366,great_circle_km,PhysRevLett.108.128701
+Fortaleza,road,Road,LatinAmerica,325,470,great_circle_km,PhysRevLett.108.128701
+Caracas,road,Road,LatinAmerica,329,474,great_circle_km,PhysRevLett.108.128701
+Sao Paulo,road,Road,LatinAmerica,383,542,great_circle_km,PhysRevLett.108.128701
+Monterrey,road,Road,LatinAmerica,452,711,great_circle_km,PhysRevLett.108.128701
+Brasilia,road,Road,LatinAmerica,464,546,great_circle_km,PhysRevLett.108.128701
+Buenos Aires,road,Road,LatinAmerica,484,774,great_circle_km,PhysRevLett.108.128701
+Santiago,road,Road,LatinAmerica,490,650,great_circle_km,PhysRevLett.108.128701
+Lima,road,Road,LatinAmerica,492,728,great_circle_km,PhysRevLett.108.128701
+Santo Domingo,road,Road,LatinAmerica,539,755,great_circle_km,PhysRevLett.108.128701
+Porto Alegre,road,Road,LatinAmerica,555,736,great_circle_km,PhysRevLett.108.128701
+Mexico City,road,Road,LatinAmerica,597,933,great_circle_km,PhysRevLett.108.128701
+Belo Horizonte,road,Road,LatinAmerica,607,893,great_circle_km,PhysRevLett.108.128701
+Medellin,road,Road,LatinAmerica,646,923,great_circle_km,PhysRevLett.108.128701
+Guayaquil,road,Road,LatinAmerica,655,1180,great_circle_km,PhysRevLett.108.128701
+Guadalajara,road,Road,LatinAmerica,667,1082,great_circle_km,PhysRevLett.108.128701
+Bogota,road,Road,LatinAmerica,688,1021,great_circle_km,PhysRevLett.108.128701
+Salvador,road,Road,LatinAmerica,831,997,great_circle_km,PhysRevLett.108.128701
+Dallas,road,Road,US,317,495,great_circle_km,PhysRevLett.108.128701
+Los Angeles,road,Road,US,317,510,great_circle_km,PhysRevLett.108.128701
+Memphis,road,Road,US,353,450,great_circle_km,PhysRevLett.108.128701
+Fort Worth,road,Road,US,394,612,great_circle_km,PhysRevLett.108.128701
+El Paso,road,Road,US,455,715,great_circle_km,PhysRevLett.108.128701
+Charlotte,road,Road,US,476,655,great_circle_km,PhysRevLett.108.128701
+San Jose,road,Road,US,513,733,great_circle_km,PhysRevLett.108.128701
+Jacksonville,road,Road,US,604,826,great_circle_km,PhysRevLett.108.128701
+New York,road,Road,US,676,1012,great_circle_km,PhysRevLett.108.128701
+Columbus,road,Road,US,709,1064,great_circle_km,PhysRevLett.108.128701
+Houston,road,Road,US,757,1101,great_circle_km,PhysRevLett.108.128701
+San Francisco,road,Road,US,839,1219,great_circle_km,PhysRevLett.108.128701
+Indianapolis,road,Road,US,879,1255,great_circle_km,PhysRevLett.108.128701
+Philadelphia,road,Road,US,1099,1691,great_circle_km,PhysRevLett.108.128701
+Chicago,road,Road,US,1196,1681,great_circle_km,PhysRevLett.108.128701
+San Diego,road,Road,US,1340,1578,great_circle_km,PhysRevLett.108.128701
+San Antonio,road,Road,US,1701,2036,great_circle_km,PhysRevLett.108.128701
+Austin,road,Road,US,1741,2214,great_circle_km,PhysRevLett.108.128701
+Detroit,road,Road,US,1756,2241,great_circle_km,PhysRevLett.108.128701
+Phoenix,road,Road,US,2488,3256,great_circle_km,PhysRevLett.108.128701
+road-minnesota,road,Road,other,2640,3302,unit,nr

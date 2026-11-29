@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+._*
+.DS_Store
+*.npz
+*.npy
+*.h5
+data/raw/
+out/
+logs/

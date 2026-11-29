@@ -1,0 +1,14 @@
+name: nei
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - scipy=1.12.0
+  - scikit-learn=1.4.1
+  - networkx=3.2.1
+  - pandas
+  - matplotlib
+  - openpyxl
+  - threadpoolctl
+  - numba
+  - graph-tool        # nested SBM partitions (src/nulls/t3_partition*.py)

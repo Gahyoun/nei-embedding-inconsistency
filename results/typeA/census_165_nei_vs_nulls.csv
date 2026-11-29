@@ -1,0 +1,166 @@
+network,group,source_key,edge_length,N,E,I_real,I_deg_mean,I_gnm_mean,S_real,S_deg_mean,S_gnm_mean,C_deg,C_gnm,BH_deg,BH_gnm,marks
+ca-sandi auths,non-road,,unit,81,119,0.0509,0.0592,0.0575,0.0192,0.0189,0.0148,0.793,0.817,False,False,
+ca-netscience,non-road,,unit,352,707,0.0329,0.0891,0.102,0.570,0.0230,0.0183,0.206,0.179,True,True,*
+ca-GrQc,non-road,,unit,4057,13414,0.0929,0.123,0.144,0.0329,0.0153,0.0132,0.743,0.637,True,True,*a
+ca-Erdos992,non-road,,unit,5026,7455,0.0800,0.123,0.111,0.499,0.119,0.0188,0.544,0.602,True,True,*a
+inf-USAir97,non-road,,w,332,2126,0.0114,0.0491,0.0919,0.0656,0.0102,0.0194,0.184,0.0986,True,True,*
+inf-euroroad,non-road,,unit,1039,1305,0.0248,0.0772,0.0821,0.0525,0.0259,0.0377,0.305,0.287,True,True,*
+fb-pages-food,non-road,rozemberczki2019gemsec,unit,620,2091,0.0617,0.100,0.134,0.0432,0.0260,0.0158,0.604,0.453,True,True,*
+soc-hamsterster,non-road,soc-hamsterster,unit,2000,16096,0.0744,0.126,0.161,0.0891,0.0151,0.00970,0.571,0.449,True,True,*a
+fb-pages-tvshow,non-road,,unit,3892,17238,0.0802,0.124,0.152,0.367,0.0159,0.0113,0.599,0.489,True,True,*a
+soc-advogato,non-road,massa2009bowling,unit,5054,39374,0.0860,0.113,0.161,0.0223,0.0313,0.00895,0.754,0.529,True,True,*
+fb-pages-politician,non-road,rozemberczki2019gemsec,unit,5908,41705,0.0800,0.127,0.163,0.153,0.0141,0.00882,0.601,0.470,True,True,*a
+fb-pages-government,non-road,rozemberczki2019gemsec,unit,7057,89429,0.0643,0.128,0.167,0.0182,0.0182,0.00715,0.497,0.380,True,True,*
+soc-wiki-elec,non-road,,unit,7066,100726,0.0785,0.101,0.171,0.0335,0.0310,0.00659,0.768,0.455,True,True,*a
+Chilean grid (reduced),non-road,,unit,218,527,0.0530,0.0955,0.107,0.0539,0.0294,0.0174,0.547,0.487,True,True,*
+Chilean grid (no tap),non-road,,line_length,280,358,0.0122,0.0460,0.0450,0.0455,0.0914,0.0999,0.250,0.255,True,True,*
+Chilean grid (with tap),non-road,,line_length,304,384,0.0117,0.0463,0.0440,0.0321,0.108,0.119,0.238,0.251,True,True,*
+US airports (2010),non-road,opsahl2011anchorage,1/w,1572,17214,0.0200,0.0274,0.0963,0.00278,0.00491,0.0151,0.721,0.206,True,True,*
+Openflights airports (2010),non-road,opsahl2011anchorage,1/w,2905,15645,0.0469,0.0896,0.137,0.158,0.0215,0.0140,0.462,0.303,True,True,*
+Global air network (2023),non-road,,1/w,3231,18905,0.0550,0.0812,0.132,0.0732,0.0194,0.0147,0.645,0.396,True,True,*
+bio-celegans,non-road,,unit,453,2025,0.0705,0.0989,0.142,0.0755,0.0252,0.0145,0.676,0.472,True,True,*
+bio-SC-LC,non-road,,1/w,1999,20447,0.0847,0.123,0.162,0.0262,0.0116,0.00953,0.681,0.516,True,True,*
+bio-WormNet-v3,non-road,cho2014wormnet,unit,2274,78327,0.0614,0.141,0.172,0.194,0.00870,0.00638,0.403,0.331,True,True,*
+bio-DM-CX,non-road,,1/w,4032,76712,0.00918,0.114,0.159,0.00692,0.0108,0.00962,0.0783,0.0559,True,True,*
+bn-mouse-vis-cortex-2,non-road,bock2011network,unit,193,213,0.0893,0.0776,0.0453,0.0590,0.0359,0.0724,1.07,1.84,False,False,
+bn-mouse-brain-1,non-road,,unit,213,16089,0.0862,0.142,0.173,0.0195,0.00837,0.00805,0.595,0.489,True,True,*
+bn-macaque-rhesus-1,non-road,,unit,242,3054,0.0561,0.130,0.165,0.0157,0.0108,0.0105,0.423,0.334,True,True,*
+bn-mouse-kasthuri-v4,non-road,kasthuri2015saturated,unit,987,1535,0.0870,0.0797,0.0984,0.117,0.0590,0.0234,1.04,0.841,False,False,
+bn-mouse-retina-1,non-road,,unit,1076,90811,0.0754,0.147,0.188,0.0768,0.00880,0.00479,0.481,0.376,True,True,*
+bn-fly-drosophila-1,non-road,takemura2013visual,unit,1770,8905,0.0641,0.0984,0.153,0.0583,0.0238,0.0122,0.629,0.405,True,True,*
+ENZYMES-g297,non-road,borgwardt2005protein,unit,121,149,0.0203,0.0453,0.0511,0.00312,0.0195,0.0343,0.442,0.392,False,False,
+ENZYMES-g295,non-road,borgwardt2005protein,unit,123,139,0.0314,0.0336,0.0425,0.0238,0.0197,0.0459,0.879,0.695,False,False,
+ENZYMES-g296,non-road,borgwardt2005protein,unit,125,141,0.0246,0.0358,0.0410,0.00978,0.0272,0.0435,0.674,0.589,False,False,
+eco-foodweb-baydry,non-road,,unit,128,2106,0.0560,0.148,0.172,0.0214,0.0115,0.0121,0.357,0.308,True,True,*
+eco-foodweb-baywet,non-road,,unit,128,2075,0.0667,0.148,0.172,0.0273,0.0117,0.0122,0.424,0.365,True,True,*
+econ-mbeacxc,non-road,davis2011university,1/w,487,41686,0.0603,0.0898,0.111,0.0199,0.0155,0.0182,0.655,0.529,True,True,*
+econ-psmigr1,non-road,davis2011university,1/w,3140,410781,0.0570,0.0749,0.114,0.0160,0.0140,0.0164,0.750,0.493,True,True,*
+socfb-Caltech36,non-road,traud2012social,unit,762,16651,0.0698,0.133,0.172,0.0180,0.0102,0.00749,0.511,0.397,True,True,*
+socfb-Williams40,non-road,traud2012social,unit,2788,112985,0.0482,0.141,0.173,0.0164,0.0118,0.00602,0.337,0.275,True,True,*
+socfb-Mich67,non-road,traud2012social,unit,3745,81901,0.0303,0.130,0.170,0.0217,0.0135,0.00692,0.223,0.170,True,True,*
+socfb-MIT,non-road,traud2012social,unit,6402,251230,0.0692,0.121,0.170,0.0227,0.0144,0.00631,0.563,0.402,True,True,*
+socfb-Dartmouth6,non-road,traud2012social,unit,7677,304065,0.0365,0.123,0.170,0.0149,0.0131,0.00624,0.293,0.212,True,True,*
+socfb-Duke14,non-road,traud2012social,unit,9885,506437,0.0356,0.119,0.170,0.0153,0.0122,0.00607,0.295,0.206,True,True,*
+ia-infect-hyper,non-road,isella2011what,unit,113,2196,0.133,0.136,0.168,0.0133,0.0106,0.0118,0.967,0.782,True,True,*
+ia-radoslaw-email,non-road,michalski2011matching,unit,167,3250,0.0767,0.112,0.176,0.0133,0.0121,0.0111,0.669,0.427,True,True,*
+ia-primary-school,non-road,stehle2011high,unit,242,8317,0.0909,0.151,0.179,0.0544,0.00904,0.00897,0.577,0.485,True,True,*
+ia-email-univ,non-road,,unit,1133,5451,0.0799,0.122,0.149,0.0327,0.0145,0.0131,0.641,0.525,True,True,*
+ia-reality,non-road,eagle2006reality,unit,6809,7680,0.115,0.139,0.0927,0.354,0.169,0.0308,0.725,1.09,True,False,*
+power-eris1176,non-road,davis2011university,unit,1174,8687,0.0382,0.126,0.160,0.0529,0.0237,0.0106,0.293,0.231,True,True,*
+power-US-Grid,non-road,watts1998collective,unit,4941,6594,0.00474,0.0982,0.106,0.0486,0.0241,0.0216,0.0444,0.0413,True,True,*
+power-bcspwr10,non-road,davis2011university,unit,5300,8271,0.0106,0.115,0.115,0.833,0.0180,0.0178,0.0550,0.0552,True,True,*
+rt-twitter-copen,non-road,,unit,761,1029,0.0864,0.0861,0.0871,0.342,0.0892,0.0353,0.880,0.869,False,False,
+rt-occupywallst,non-road,,unit,3609,3829,0.178,0.179,0.0729,0.00582,0.00745,0.0552,0.989,2.42,True,False,*a
+rt-tcot,non-road,,unit,4546,5500,0.0724,0.0719,0.0956,0.114,0.0726,0.0289,0.970,0.729,False,True,*a
+rt-libya,non-road,,unit,5066,5539,0.0816,0.0755,0.0831,0.667,0.0965,0.0422,0.899,0.817,False,False,a
+rt-mittromney,non-road,,unit,7974,8533,0.0958,0.102,0.0848,0.219,0.0590,0.0382,0.885,1.06,True,False,*a
+rt-lolgop,non-road,,unit,9763,10073,0.192,0.193,0.0743,0.00409,0.00588,0.0455,0.991,2.57,True,False,*a
+soc-wiki-Vote,non-road,leskovec2010signed,unit,889,2914,0.0526,0.106,0.134,0.0191,0.0270,0.0155,0.490,0.387,True,True,*
+tech-routers-rf,non-road,,unit,2113,6632,0.0702,0.117,0.139,0.0530,0.0371,0.0143,0.588,0.493,True,True,*
+tech-WHOIS,non-road,,unit,7476,56943,0.0718,0.128,0.164,0.0674,0.0272,0.00849,0.543,0.426,True,True,*
+web-polblogs,non-road,adamic2005political,unit,643,2280,0.0590,0.0992,0.136,0.0258,0.0331,0.0156,0.584,0.426,True,True,*
+web-edu,non-road,,unit,3031,6474,0.138,0.110,0.126,0.0154,0.0228,0.0158,1.24,1.08,False,False,
+web-EPA,non-road,,unit,4253,8896,0.0912,0.111,0.128,0.0652,0.0682,0.0152,0.803,0.699,True,True,*
+web-spam,non-road,,unit,4767,37375,0.0578,0.123,0.161,0.0808,0.0230,0.00894,0.452,0.346,True,True,*
+Shenzhen,road,,great_circle_km,93,106,0.0379,0.0345,0.0382,0.0902,0.107,0.101,1.01,0.910,False,False,
+Wuhan,road,,great_circle_km,117,156,0.0113,0.0500,0.0478,0.120,0.0423,0.0665,0.113,0.119,False,False,
+Guangzhou,road,,great_circle_km,159,189,0.0165,0.0388,0.0417,0.0429,0.0899,0.106,0.394,0.366,False,False,
+Jakarta,road,,great_circle_km,232,291,2.09e-4,0.0531,0.0471,2.19e-5,0.0290,0.0241,0.00390,0.00440,False,False,
+Dhaka,road,,great_circle_km,300,310,0.0683,0.0360,0.0374,0.960,0.0899,0.0819,1.24,1.19,False,False,
+Karachi,road,,great_circle_km,316,419,0.0115,0.0626,0.0563,0.390,0.0326,0.0259,0.0297,0.0331,False,False,
+Delhi,road,,great_circle_km,405,482,0.00954,0.0491,0.0433,0.0511,0.0409,0.0364,0.137,0.155,False,False,
+Tehran,road,,great_circle_km,435,638,2.44e-4,0.0752,0.0595,2.16e-4,0.0275,0.0222,0.00283,0.00357,False,False,
+Mumbai,road,,great_circle_km,507,727,0.0227,0.0780,0.0650,0.0687,0.0305,0.0236,0.269,0.323,False,False,
+Nagoya,road,,great_circle_km,566,947,3.63e-4,0.0978,0.0835,5.66e-5,0.0250,0.0196,0.00368,0.00431,False,False,
+Osaka,road,,great_circle_km,676,1029,1.56e-14,0.0943,0.0791,2.42e-24,0.0258,0.0213,,,False,False,†
+Beijing,road,,great_circle_km,678,898,4.22e-6,0.0795,0.0660,1.06e-6,0.0257,0.0211,4.90e-5,5.91e-5,False,False,
+Seoul,road,,great_circle_km,716,1036,0.00289,0.0898,0.0760,0.00434,0.0252,0.0211,0.0305,0.0361,False,False,
+Manila,road,,great_circle_km,733,1027,1.29e-8,0.0749,0.0644,3.33e-13,0.0269,0.0224,1.71e-7,1.99e-7,False,False,
+Bangkok,road,,great_circle_km,854,1084,0.00734,0.0695,0.0565,0.613,0.0306,0.0236,0.0163,0.0201,False,False,
+Taipei,road,,great_circle_km,1014,1587,1.06e-9,0.0964,0.0796,1.72e-13,0.0230,0.0189,1.09e-8,1.31e-8,False,False,
+Hong Kong,road,,great_circle_km,1112,1479,0.00845,0.0782,0.0674,0.00229,0.0241,0.0201,0.108,0.125,False,False,
+Tokyo,road,,great_circle_km,1253,1958,0.00140,0.0990,0.0829,0.00789,0.0222,0.0189,0.0125,0.0149,False,False,
+Kolkata,road,,great_circle_km,1426,1856,1.81e-4,0.0854,0.0752,7.04e-5,0.0247,0.0206,0.00211,0.00239,False,False,
+Shanghai,road,,great_circle_km,2378,3012,8.62e-5,0.0837,0.0724,2.51e-5,0.0207,0.0198,0.00102,0.00118,False,False,
+Kano,road,,great_circle_km,43,46,0.0308,0.0308,0.0361,0.0919,0.259,0.275,0.981,0.837,False,False,
+Abidjan,road,,great_circle_km,224,284,0.00432,0.0554,0.0484,0.00900,0.0410,0.0302,0.0449,0.0515,False,False,
+Alexandria,road,,great_circle_km,235,294,0.0193,0.0538,0.0505,0.0286,0.0354,0.0309,0.305,0.325,False,False,
+Pretoria,road,,great_circle_km,238,334,2.08e-14,0.0660,0.0615,3.40e-25,0.0356,0.0272,,,False,False,†
+Lagos,road,,great_circle_km,305,396,0.0623,0.0569,0.0571,0.170,0.0240,0.0220,1.06,1.06,False,False,
+Accra,road,,great_circle_km,317,389,0.0436,0.0519,0.0496,0.294,0.0497,0.0391,0.685,0.716,False,False,
+Kinshasa,road,,great_circle_km,372,598,2.27e-8,0.0851,0.0679,8.73e-13,0.0265,0.0213,2.60e-7,3.25e-7,False,False,
+Ibadan,road,,great_circle_km,399,458,0.0156,0.0561,0.0526,0.254,0.0301,0.0332,0.0808,0.0861,False,False,
+Dar Es Salaam,road,,great_circle_km,417,622,0.00584,0.0762,0.0625,0.0269,0.0324,0.0212,0.0604,0.0736,False,False,
+Addis Ababa,road,,great_circle_km,433,594,0.0261,0.0675,0.0607,0.0573,0.0227,0.0214,0.338,0.375,False,False,
+Johannesburg,road,,great_circle_km,436,660,7.06e-15,0.0842,0.0784,3.86e-25,0.0223,0.0195,,,False,False,†
+Luanda,road,,great_circle_km,467,571,0.0112,0.0568,0.0535,0.0872,0.0324,0.0284,0.211,0.225,False,False,
+Durban,road,,great_circle_km,477,684,0.0133,0.0688,0.0586,0.0272,0.0275,0.0206,0.180,0.212,False,False,
+Khartoum,road,,great_circle_km,524,832,4.15e-15,0.100,0.0845,8.93e-27,0.0232,0.0193,,,False,False,†
+Algiers,road,,great_circle_km,592,717,0.0106,0.0613,0.0591,0.0431,0.0291,0.0276,0.134,0.139,False,False,
+Casablanca,road,,great_circle_km,639,879,1.12e-14,0.0793,0.0672,6.87e-25,0.0266,0.0220,,,False,False,†
+Dakar,road,,great_circle_km,664,969,0.00608,0.0842,0.0722,0.111,0.0267,0.0216,0.0223,0.0260,False,False,
+Cairo,road,,great_circle_km,720,1022,3.51e-8,0.0841,0.0687,2.97e-10,0.0257,0.0200,4.12e-7,5.05e-7,False,False,
+Nairobi,road,,great_circle_km,745,946,1.51e-4,0.0677,0.0532,1.60e-5,0.0386,0.0284,0.00221,0.00281,False,False,
+Cape Town,road,,great_circle_km,1042,1466,3.57e-4,0.0842,0.0707,7.74e-4,0.0245,0.0208,0.00359,0.00427,False,False,
+Tunis,road,,great_circle_km,1731,2182,0.0232,0.0804,0.0690,0.539,0.0269,0.0219,0.145,0.169,False,False,
+Lyon,road,,great_circle_km,434,663,0.00990,0.0729,0.0661,0.113,0.0309,0.0276,0.0828,0.0913,False,False,
+Marseille,road,,great_circle_km,594,818,0.00620,0.0831,0.0674,0.0245,0.0320,0.0227,0.0652,0.0803,False,False,
+Naples,road,,great_circle_km,647,873,0.00496,0.0740,0.0646,0.0386,0.0255,0.0215,0.0483,0.0554,False,False,
+Bucharest,road,,great_circle_km,714,952,2.22e-4,0.0777,0.0656,5.24e-4,0.0276,0.0234,0.00261,0.00310,False,False,
+Budapest,road,,great_circle_km,899,1308,0.00676,0.0786,0.0623,0.155,0.0308,0.0221,0.0412,0.0520,False,False,
+Barcelona,road,,great_circle_km,1101,1652,0.00511,0.0753,0.0611,0.0294,0.0273,0.0199,0.0583,0.0718,False,False,
+Sofia,road,,great_circle_km,1241,1919,3.67e-6,0.0799,0.0603,2.80e-6,0.0320,0.0240,4.18e-5,5.54e-5,False,False,
+Milan,road,,great_circle_km,1354,1722,0.00282,0.0751,0.0627,0.0146,0.0289,0.0234,0.0324,0.0388,False,False,
+Vienna,road,,great_circle_km,1539,2041,0.0220,0.0778,0.0620,0.0980,0.0264,0.0211,0.245,0.308,False,False,
+Rome,road,,great_circle_km,1672,2138,2.19e-4,0.0699,0.0568,1.59e-4,0.0287,0.0221,0.00304,0.00374,False,False,
+Valencia,road,,great_circle_km,1748,2372,0.00491,0.0844,0.0690,0.00619,0.0224,0.0189,0.0567,0.0694,False,False,
+Hamburg,road,,great_circle_km,1862,2375,0.0137,0.0744,0.0648,0.918,0.0237,0.0205,0.0653,0.0751,False,False,
+Madrid,road,,great_circle_km,1939,2534,0.00607,0.0839,0.0695,0.340,0.0246,0.0205,0.0361,0.0436,False,False,
+Warsaw,road,,great_circle_km,2031,2557,0.0120,0.0766,0.0613,0.762,0.0255,0.0212,0.0745,0.0932,False,False,
+Prague,road,,great_circle_km,2116,2491,0.0131,0.0723,0.0585,0.0221,0.0313,0.0242,0.176,0.217,False,False,
+London,road,,great_circle_km,2217,2855,4.52e-4,0.0782,0.0690,9.77e-5,0.0246,0.0212,0.00574,0.00650,False,False,
+Berlin,road,,great_circle_km,2418,3077,0.00106,0.0802,0.0620,0.00437,0.0234,0.0199,0.0123,0.0159,False,False,
+Brussels,road,,great_circle_km,3123,4101,7.53e-7,0.0814,0.0675,6.74e-8,0.0239,0.0201,9.14e-6,1.10e-5,False,False,
+Paris,road,,great_circle_km,3368,3925,8.52e-4,0.0618,0.0521,8.57e-4,0.0365,0.0258,0.0134,0.0159,False,False,
+Munich,road,,great_circle_km,3870,5214,0.00874,0.0828,0.0702,0.0199,0.0213,0.0182,0.104,0.123,False,False,
+Recife,road,,great_circle_km,74,82,0.0211,0.0339,0.0335,0.0102,0.146,0.0939,0.611,0.618,False,False,
+Maracaibo,road,,great_circle_km,243,364,0.00409,0.0686,0.0600,0.0121,0.0221,0.0219,0.0342,0.0392,False,False,
+Rio de Janeiro,road,,great_circle_km,279,366,0.0305,0.0612,0.0540,0.0735,0.0406,0.0308,0.457,0.518,False,False,
+Fortaleza,road,,great_circle_km,325,470,0.0151,0.0752,0.0657,0.0456,0.0242,0.0203,0.184,0.211,False,False,
+Caracas,road,,great_circle_km,329,474,0.00356,0.0753,0.0676,0.0350,0.0262,0.0217,0.0214,0.0239,False,False,
+Sao Paulo,road,,great_circle_km,383,542,0.0147,0.0712,0.0626,0.265,0.0391,0.0325,0.111,0.126,False,False,
+Monterrey,road,,great_circle_km,452,711,0.00243,0.0894,0.0770,0.00218,0.0237,0.0207,0.0253,0.0294,False,False,
+Brasilia,road,,great_circle_km,464,546,0.0280,0.0522,0.0466,0.491,0.0388,0.0352,0.354,0.397,False,False,
+Buenos Aires,road,,great_circle_km,484,774,5.45e-4,0.0829,0.0740,2.13e-4,0.0320,0.0267,0.00626,0.00701,False,False,
+Santiago,road,,great_circle_km,490,650,0.00286,0.0660,0.0542,0.00114,0.0521,0.0379,0.0432,0.0526,False,False,
+Lima,road,,great_circle_km,492,728,0.00836,0.0801,0.0671,0.837,0.0291,0.0230,0.0491,0.0586,False,False,
+Santo Domingo,road,,great_circle_km,539,755,0.00285,0.0711,0.0636,0.0962,0.0369,0.0320,0.0203,0.0227,False,False,
+Porto Alegre,road,,great_circle_km,555,736,6.26e-4,0.0672,0.0596,5.06e-4,0.0383,0.0301,0.00892,0.0101,False,False,
+Mexico City,road,,great_circle_km,597,933,7.25e-15,0.0879,0.0739,6.69e-26,0.0233,0.0191,,,False,False,†
+Belo Horizonte,road,,great_circle_km,607,893,0.0211,0.0794,0.0664,0.347,0.0286,0.0225,0.164,0.196,False,False,
+Medellin,road,,great_circle_km,646,923,0.0102,0.0792,0.0670,0.258,0.0262,0.0224,0.0431,0.0509,False,False,
+Guayaquil,road,,great_circle_km,655,1180,6.08e-15,0.111,0.0929,2.36e-25,0.0234,0.0199,,,False,False,†
+Guadalajara,road,,great_circle_km,667,1082,2.12e-6,0.0944,0.0788,7.80e-8,0.0301,0.0274,2.21e-5,2.65e-5,False,False,
+Bogota,road,,great_circle_km,688,1021,3.94e-5,0.0773,0.0722,1.67e-6,0.0245,0.0222,5.03e-4,5.38e-4,False,False,
+Salvador,road,,great_circle_km,831,997,2.83e-7,0.0667,0.0570,1.34e-8,0.0279,0.0261,4.21e-6,4.92e-6,False,False,
+Dallas,road,,great_circle_km,317,495,0.00970,0.0838,0.0706,0.129,0.0257,0.0203,0.0739,0.0877,False,False,
+Los Angeles,road,,great_circle_km,317,510,0.0183,0.0825,0.0752,1.47,0.0283,0.0255,0.0396,0.0434,False,False,
+Memphis,road,,great_circle_km,353,450,0.00457,0.0638,0.0588,0.0289,0.0287,0.0251,0.0482,0.0522,False,False,
+Fort Worth,road,,great_circle_km,394,612,2.19e-4,0.0884,0.0760,4.47e-5,0.0242,0.0205,0.00241,0.00280,False,False,
+El Paso,road,,great_circle_km,455,715,0.0274,0.0877,0.0737,0.0619,0.0269,0.0241,0.292,0.347,False,False,
+Charlotte,road,,great_circle_km,476,655,0.00247,0.0700,0.0615,0.0454,0.0346,0.0302,0.0176,0.0200,False,False,
+San Jose,road,,great_circle_km,513,733,0.00473,0.0675,0.0598,0.309,0.0330,0.0277,0.0406,0.0458,False,False,
+Jacksonville,road,,great_circle_km,604,826,0.0170,0.0751,0.0606,0.107,0.0385,0.0306,0.189,0.234,False,False,
+New York,road,,great_circle_km,676,1012,0.00585,0.0770,0.0649,0.236,0.0324,0.0250,0.0211,0.0250,False,False,
+Columbus,road,,great_circle_km,709,1064,0.00289,0.0888,0.0781,0.00274,0.0254,0.0210,0.0315,0.0359,False,False,
+Houston,road,,great_circle_km,757,1101,3.73e-6,0.0823,0.0739,9.04e-8,0.0294,0.0267,4.47e-5,4.98e-5,False,False,
+San Francisco,road,,great_circle_km,839,1219,0.00629,0.0794,0.0709,0.154,0.0273,0.0222,0.0506,0.0566,False,False,
+Indianapolis,road,,great_circle_km,879,1255,0.0118,0.0810,0.0670,0.403,0.0336,0.0268,0.0562,0.0678,False,False,
+Philadelphia,road,,great_circle_km,1099,1691,3.72e-7,0.0945,0.0784,3.66e-9,0.0247,0.0198,3.90e-6,4.70e-6,False,False,
+Chicago,road,,great_circle_km,1196,1681,0.00362,0.0776,0.0624,0.00168,0.0244,0.0194,0.0460,0.0572,False,False,
+San Diego,road,,great_circle_km,1340,1578,0.0238,0.0672,0.0560,0.0189,0.0355,0.0253,0.348,0.418,False,False,
+San Antonio,road,,great_circle_km,1701,2036,0.0470,0.0665,0.0588,0.0419,0.0349,0.0286,0.702,0.793,False,False,
+Austin,road,,great_circle_km,1741,2214,0.0130,0.0713,0.0602,0.00620,0.0313,0.0254,0.181,0.214,False,False,
+Detroit,road,,great_circle_km,1756,2241,6.46e-4,0.0708,0.0574,8.07e-4,0.0308,0.0235,0.00863,0.0106,False,False,
+Phoenix,road,,great_circle_km,2488,3256,0.0201,0.0633,0.0578,0.531,0.0236,0.0195,0.223,0.244,False,False,
+road-minnesota,road,,unit,2640,3302,7.79e-8,0.0989,0.0958,1.32e-8,0.0232,0.0305,7.80e-7,8.05e-7,False,False,

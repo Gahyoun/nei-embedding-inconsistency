@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscripts below."
+title: "nei-embedding-inconsistency"
+license: GPL-3.0-only
+authors:
+  - family-names: Gim
+    given-names: Gahyoun
+  - family-names: Lee
+    given-names: Sang Hoon
+    affiliation: "Gyeongsang National University"
+references:
+  - type: article
+    title: "Network Embedding Inconsistency Reveals Structural Information Beyond Degrees and Modules"
+    authors:
+      - family-names: Gim
+        given-names: Gahyoun
+      - family-names: Lee
+        given-names: Sang Hoon
+    status: in-preparation
+    year: 2026
+  - type: article
+    title: "The stress landscape behind the narrow ensemble of network embeddings"
+    authors:
+      - family-names: Gim
+        given-names: Gahyoun
+      - family-names: Lee
+        given-names: Sang Hoon
+    status: in-preparation
+    year: 2026

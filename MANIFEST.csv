@@ -1,0 +1,71 @@
+repo_path,origin,md5_origin,modified
+src/census/nei_sweep_v2.py,cluster:Real_network_NEI/census/nei_sweep_v2.py,ba41f65bc71c444f19b8c125568c178e,one import line (run_referee_sweep -> census_observables); computation unchanged
+src/census/nei_sweep_chunk.py,cluster:Real_network_NEI/census/nei_sweep_chunk.py,f42eb52423ec2434d08ac611a90f1a3c,no
+src/census/nei_sweep_merge.py,cluster:Real_network_NEI/census/nei_sweep_merge.py,c3d8fd1c4dfa6ee2ea0b4bfc0a0823b7,no
+src/census/nei_core.py,cluster:Real_network_NEI/census/nei_core.py,a9c14e7aa52c3ce1bafb25a914875dff,no
+src/census/census_observables.py,cluster:Real_network_NEI/census/census_observables.py,9eeef39a6029c11352849fd869174313,"module renames, comments, input/output paths"
+src/census/run_nei_unified.py,cluster:Real_network_NEI/run_nei_unified.py,d8a471050ee28e35ae96c10380b72506,paths only (environment variables)
+src/census/nei_gpu.py,cluster:Real_network_NEI/census/nei_gpu.py,2d817ae84cb39f60ab413b61ade9b05c,no
+src/census/nei_sweep_chunk_gpu.py,cluster:Real_network_NEI/census/nei_sweep_chunk_gpu.py,e27c8f49cf67dfd524fa94b4dc3972cd,no
+src/census/basin_stats.py,cluster:Real_network_NEI/census/basin_stats.py,428dfe351a534a01ae51bea9c60bb050,"module renames, comments, input/output paths"
+src/nulls/graph_null_ensemble.py,cluster:nei_s9/graph_null_ensemble.py,50de86f839a8e3dc72c46f6c43b1a9c5,no
+src/nulls/fastswitch.py,cluster:nei_s9/fastswitch.py,e76c7d5edaed0cd7612ca099c61a1fd0,no
+src/nulls/null_census.py,cluster:nei_s9/null_census.py,6f80731918e11bbb9c4648b590accee1,"module renames, comments, input/output paths"
+src/nulls/t3_common.py,cluster:nei_s9/t3_common.py,8afee8b2f4102c7d3ba6541b26f4385a,"module renames, comments, input/output paths"
+src/nulls/t3_partition.py,cluster:nei_s9/t3_partition.py,9dc92009e661c4b3d46c912640afe365,no
+src/nulls/t3_partition_plain.py,cluster:nei_s9/t3_partition_plain.py,bf350b5234ef495a415ffd31814d83f2,no
+src/nulls/t3_sample.py,cluster:nei_s9/t3_sample.py,6f0269d5d55fd262182c7d4d0b0957f1,no
+src/nulls/t3_sample_plain.py,cluster:nei_s9/t3_sample_plain.py,b3491175847dd51594d09267f1f1a53c,no
+src/nulls/clu_counts.py,NEI-clunull-2026-11-14/code/clu_counts.py,746cb151785899da0e89c7610484e4c1,no
+src/nulls/clu_embed.py,NEI-clunull-2026-11-14/code/clu_embed.py,9b46ab84565a2b91eaeb03b939ea067e,paths only (environment variables)
+src/nulls/clu_gen.py,NEI-clunull-2026-11-14/code/clu_gen.py,42936416e442765b3b50bbd852d8f138,no
+src/nulls/clu_null.py,NEI-clunull-2026-11-14/code/clu_null.py,506e01661361aae2516cc26c88cdb586,paths only (environment variables)
+src/nulls/clu_regen.py,NEI-clunull-2026-11-14/code/clu_regen.py,4abced0e5eea0eab115a40104f237d89,no
+src/nulls/clu_table_block.py,NEI-clunull-2026-11-14/code/clu_table_block.py,a02e738befb43a0c800afb8a18573c3c,no
+src/nulls/clu_validate.py,NEI-clunull-2026-11-14/code/clu_validate.py,b6733287acc395f4921cff5e6a43a086,no
+src/nulls/arch_mds.py,cluster:nei_s9/arch/arch_mds.py,b1db7255b6d7bae869872d0f853acb41,no
+src/typeA/model_sweep_m500.py,nei-krds-design-20261031/code/model_sweep_m500.py,10ca384cc04a48de70b609d605a189cf,no
+src/typeA/nav_pair_analysis.py,nei-krds-design-20261031/code/nav_pair_analysis.py,d18f5c8d794c1f3ebfb9bccf87440586,no
+src/typeA/nav_averaging_check.py,nei-krds-design-20261031/code/nav_averaging_check.py,c1cbf30642446c8a6e57d08cb21dafe3,no
+src/typeA/ens_moments.py,nei-krds-design-20261031/code/cluster/ens_moments.py,e6c9920e19cb9ff2e3d52e6856fdaa45,no
+src/typeB/s9_lib.py,cluster:nei_s9/s9_lib.py,f3c55dd3c1f70a38f6b527e40cb59104,no
+src/typeB/s9_run.py,cluster:nei_s9/s9_run.py,970d814cf6a8c7c32d147bdb04aa42d5,no
+src/typeB/hess_spec_gpu.py,Hessian-basin measure/code/hess_spec_gpu.py,d660752394a8c89f4194597b5d024baa,no
+src/typeB/hessian_spectrum.py,cluster:Real_network_NEI/census/hessian_spectrum.py,0c192e52c394f9ada37ca295b821d23b,no
+src/typeB/decompose.py,cluster:Real_network_NEI/census/decompose.py,11c562868dce3e55de0d58fbc2f32aaf,no
+src/typeB/hessian_tests.py,nei-krds-design-20261031/code/hessian_tests.py,a4f34c41aab0a9980318b6f5482bb9c3,no
+src/typeB/s9_spec.py,NEI-typeB-census63-2026-11-14/spec_v1/s9_spec.py,b7d288ef0d85fb6c64ef731a0a44a65a,no
+src/typeB/mod_r5m50.py,NEI-typeB-census63-2026-11-14/module_R5M50/mod_r5m50.py,6bd21611b7152468542c2cdb3cb4d8c6,no
+src/typeB/pl_r5m50.py,NEI-typeB-census63-2026-11-14/module_R5M50/pl_r5m50.py,1c4b715af123602b14cf56125e5306f7,no
+src/typeB/chi_exact.py,NEI-typeB-census63-2026-11-14/module_R5M50/chi_exact.py,527212265a082ae1b1c77836f51d8226,no
+src/typeB/build_tab.py,NEI-typeB-census63-2026-11-14/module_R5M50/build_tab.py,8b8f73b363080e9f442939b8006eaace,no
+src/typeB/agg63.py,NEI-typeB-census63-2026-11-14/scripts/agg63.py,5f4ea84752b97d0f265a0e8d3f459a54,paths only (environment variables)
+src/typeB/bh63.py,NEI-typeB-census63-2026-11-14/scripts/bh63.py,7f289ee5d050531c40f4c7464f86a0ab,paths only (environment variables)
+src/typeB/final63.py,NEI-typeB-census63-2026-11-14/scripts/final63.py,ec5cf7771a7a5724680e3e84e20039e3,paths only (environment variables)
+src/typeB/kappa63.py,NEI-typeB-census63-2026-11-14/scripts/kappa63.py,9db6fb40ce7ebe7824ef8c4d185db3c2,paths only (environment variables)
+src/typeB/mod63.py,NEI-typeB-census63-2026-11-14/scripts/mod63.py,813182243a8a5648209df1bc43142a70,paths only (environment variables)
+src/typeB/dec_lib.py,cluster:nei_s9/dec_lib.py,45b6a52f4d98daf22958fbc5a1c4a9d3,no
+src/typeB/hd_lib.py,NEI-trackA-2026-11-10/hess_pdim_nonroad/code/hd_lib.py,baeadcc55f5cac1cee1ac91e00cfb047,no
+figures/typeA/plot_dim_sweep_stacked.py,nei-krds-design-20261031/code/plot_dim_sweep_stacked.py,91d68be0ac29a3e3acb472d36176e8b3,"module renames, comments, input/output paths"
+figures/typeA/plot_models_m500.py,nei-krds-design-20261031/code/plot_models_m500.py,2e2c659a48c977cb1a156be6c366e4cd,"module renames, comments, input/output paths"
+figures/typeA/build_fig3_stack.py,NEI-trackA-2026-11-10/manuscript/build_fig3_stack.py,17a8e38d7d432a827d7985e49ca50cd4,reads results/typeA CSVs instead of manuscript tables
+figures/typeA/build_road_stack.py,NEI-trackA-2026-11-10/manuscript/Fig-statics/build_road_stack.py,6da0908dae9bc3210a142b19fea8bd73,reads results/typeA CSVs instead of manuscript tables
+figures/typeA/build_fig_dim_empirical.py,NEI-trackA-2026-11-10/manuscript/Fig-statics/build_fig_dim_empirical.py,cc2d6cefd4d73962bdfe5943b8dad506,"module renames, comments, input/output paths"
+figures/typeA/build_dim_values.py,NEI-trackA-2026-11-10/manuscript/build_dim_values.py,543d7649d6f4c227885ddb588fc051fd,no
+figures/typeA/plot_saturation_v2.py,nei-krds-design-20261031/code/typeA/plot_saturation_v2.py,e511154599415eac3d0d1811a5eea6b3,"module renames, comments, input/output paths"
+figures/typeA/plot_nav_pair.py,nei-krds-design-20261031/code/plot_nav_pair.py,4ec2aabc1b8d30a5e0369363aa8065e1,"module renames, comments, input/output paths"
+figures/typeB/build_figSM_C_bound_sub20_rb.py,NEI-typeB-census63-2026-11-14/figs_1116/build_figSM_C_bound_sub20_rb.py,1a2ad4996cd5a2b464549fb4f53e3ecf,"module renames, comments, input/output paths"
+figures/typeB/scat_k.py,NEI-typeB-census63-2026-11-14/explore_k_1119/scat_k.py,f3db3378a1de970634998de94165bf61,"module renames, comments, input/output paths"
+figures/typeB/fig_style.py,nei-krds-design-20261031/code/typeB/notebook/fig_aps.py,62e12df253637adc71c42c7eba49a1ff,"module renames, comments, input/output paths"
+figures/typeB/nei_style.py,nei-krds-design-20261031/code/typeB/notebook/nei_style.py,45c980f6faacf0b36476b5eb52139e07,no
+figures/typeB/fig_results3.py,nei-krds-design-20261031/code/typeB/notebook/fig_results3.py,b4bf245a24f57060420452413b13e3a4,"module renames, comments, input/output paths"
+figures/typeB/fig_results2.py,nei-krds-design-20261031/code/typeB/notebook/fig_results2.py,7066329f54c563477f9a5bfda6b9662f,"module renames, comments, input/output paths"
+figures/typeB/basin_band.py,session artifact ab7d3e53 (band v3 builder),5912c51478b917c36e901a02936cbbbe,"module renames, comments, input/output paths"
+figures/typeB/null_fig.py,session artifact 5dba66e5 (FIG. compression-null builder),ea6e0766b9cee8b0c82c67603b30d95b,"module renames, comments, input/output paths"
+src/typeA/run_shell_contrast.py,NEI-handoff-2026-11-23/nei_extra/run_shell_contrast.py,caf7c093c59b11a994dd1bca22514e3f,default paths
+src/typeA/census_run.py,NEI-handoff-2026-11-23/nei_extra/census_run.py,e5e307315e61008bc2a37980e8b4cda1,no
+src/typeA/load_nr.py,NEI-handoff-2026-11-23/nei_extra/load_nr.py,99c5c07cd22db525789d61e582f623f2,no
+src/typeA/nei_extra.py,NEI-handoff-2026-11-23/nei_extra/nei_extra.py,481238556ba27a0235b8ae6ba46bdd85,docstring
+src/typeA/stress_match.py,NEI-typeA-review-2026-11-24/stress_match_1125/stress_match.py,8d98b9245ee4454120a5fce0edab6847,"input path, docstring"
+src/typeA/geo_contrast.py,geo/geo_contrast.py (2026-11-25),56d74544e605cf6dbecf9f2c5c60fbfd,no
+figures/typeA/build_fig_navigation.py,"new (2026-11-29), rebuilt from data/figures/nav_pair_analysis.json",,new
