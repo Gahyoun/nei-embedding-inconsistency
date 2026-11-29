@@ -3,7 +3,7 @@
 Code and derived data for two manuscripts by Gahyoun Gim and Sang Hoon Lee
 (Gyeongsang National University):
 
-- **A:** *Network Embedding Inconsistency Reveals Structural Information Beyond Degrees and Modules*
+- **A:** *Network embedding inconsistency reveals structural information beyond degrees and modules*
 - **B:** *The stress landscape behind the narrow ensemble of network embeddings*
 
 Each network is embedded repeatedly by minimizing the raw stress of metric multidimensional
