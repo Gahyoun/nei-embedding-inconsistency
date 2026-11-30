@@ -1,6 +1,6 @@
 # nei-embedding-inconsistency
 
-Code and derived data for two papers by Gahyoun Gim and Sang Hoon Lee
+Code and derived data for two manuscripts by Gahyoun Gim and Sang Hoon Lee
 (Gyeongsang National University):
 
 - **A:** *Network embedding inconsistency reveals structural information beyond degrees and modules*
