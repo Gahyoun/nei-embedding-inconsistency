@@ -3,7 +3,7 @@
 Code and derived data for two manuscripts by Gahyoun Gim and Sang Hoon Lee
 (Gyeongsang National University):
 
-- **A:** *Network embedding inconsistency isolates structural information beyond density, degrees, and modules*
+- **A:** *Network embedding inconsistency isolates structural information beyond density, degrees, and modules*, [arXiv:2612.00875](https://arxiv.org/abs/2612.00875)
 - **B:** *The stress landscape behind the narrow ensemble of network embeddings*
 
 Each network is embedded repeatedly by minimizing the raw stress of metric multidimensional
@@ -135,4 +135,4 @@ In `geomean_contrast_60.csv` their stored terminals predate that rerun (column `
 
 ## License and citation
 
-GNU General Public License v3.0 (GPL-3.0-only; see `LICENSE`). If you use this code, please cite the two manuscripts (`CITATION.cff`).
+GNU General Public License v3.0 (GPL-3.0-only; see `LICENSE`). If you use this code, please cite the two manuscripts (`CITATION.cff`). Paper A is available as arXiv:2612.00875.
