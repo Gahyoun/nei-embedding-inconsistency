@@ -4,7 +4,7 @@ Code and derived data for two manuscripts by Gahyoun Gim and Sang Hoon Lee
 (Gyeongsang National University):
 
 - **A:** *Network embedding inconsistency isolates structural information beyond density, degrees, and modules*, [arXiv:2612.00875](https://arxiv.org/abs/2612.00875)
-- **B:** *The stress landscape behind the reproducibility of network embeddings*
+- **B:** *The stress landscape behind the reproducibility of network embeddings*, [arXiv:2612.14982](https://arxiv.org/abs/2612.14982)
 
 Each network is embedded repeatedly by minimizing the raw stress of metric multidimensional
 scaling from independent uniform random starts (SMACOF followed by L-BFGS-B). The network
