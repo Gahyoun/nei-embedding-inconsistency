@@ -6,6 +6,8 @@ Code and derived data for two manuscripts by Gahyoun Gim and Sang Hoon Lee
 - **A:** *Network embedding inconsistency isolates structural information beyond density, degrees, and modules*, [arXiv:2612.00875](https://arxiv.org/abs/2612.00875)
 - **B:** *The stress landscape behind the reproducibility of network embeddings*, [arXiv:2612.14982](https://arxiv.org/abs/2612.14982)
 
+and reproduction code for **Type C** (in preparation): exact ground states of raw stress, the ground-state NEI and the dimension gain it certifies, and restart sampling (`src/typeC/README.md`).
+
 Each network is embedded repeatedly by minimizing the raw stress of metric multidimensional
 scaling from independent uniform random starts (SMACOF followed by L-BFGS-B). The network
 embedding inconsistency (NEI) is the mean squared coefficient of variation of labeled pair
@@ -71,10 +73,12 @@ as `.npz` (not included in this repository).
 | `src/nulls/` | null generators: degree-preserving and ER-derived (`graph_null_ensemble.py`, `null_census.py`, `fastswitch.py`), block models (`t3_*.py`), clustering-matched (`clu_*.py`), archived SMACOF (`arch_mds.py`) |
 | `src/typeA/` | model-graph sweep, ensemble moments, greedy routing, distance-shell contrast (`run_shell_contrast.py`), stress-matched contrast (`stress_match.py`), geometric-mean contrast (`geo_contrast.py`) |
 | `src/typeB/` | Hessian spectra, local quadratic residual, spectral classes, module split and orientation states, aggregation (`*63.py`, `mod_r5m50.py`, `pl_r5m50.py`) |
-| `figures/` | figure builders for A and B; figure style in `figures/typeB/fig_style.py`, category colours and markers in `nei_style.py` |
+| `src/typeC/` | Type C, one self-contained folder per section plus the research log; index and run commands in `src/typeC/README.md` |
+| `figures/` | figure builders for A, B, and C (`figures/typeC/fig_schematic.py`); figure style in `figures/typeB/fig_style.py`, category colours and markers in `nei_style.py` |
 | `data/` | `networks.csv` (165 networks, sources, edge-length conventions), `sources.bib`, `figures/` (inputs of the figure builders), `stress/` (inputs of `stress_match.py`) |
 | `results/typeA/` | per-network tables of paper A: census against both nulls, block audit, protocol check, intra/inter-module scatter, block and clustering nulls, distance-shell contrast, stress-matched contrast and its window table, geometric-mean contrast, model networks, lattice dimension |
 | `results/typeB/` | per-network tables of paper B (spectral classes over 19 resolutions, landscape observables, compression pool, matched residuals, module rows, sign tests) |
+| `results/typeC/` | archived outputs of `src/typeC/schematic/` (census, exact $p=1$, restart convergence, wheel windows), read by `figures/typeC/fig_schematic.py` |
 | `MANIFEST.csv` | origin and md5 of every script; files marked `paths only` differ from the archived copy only in replacing absolute paths by environment variables |
 
 ## Figures and tables

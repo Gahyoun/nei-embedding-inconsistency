@@ -1,0 +1,178 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=19mm]{geometry}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\begin{document}
+\begin{center}
+{\small Project NEI \(\cdot\) Type C\par}
+\medskip
+{\Large\bfseries Global optimality of orthogonal triangles\\ for the raw stress of a star\par}
+\end{center}
+
+\begin{theorem}
+Let \(m=3k\) and \(p_0=2k\). For the unit-edge star \(K_{1,m}\), use the
+unweighted raw stress
+\[
+ F(X)=\sum_{i=1}^m(\|x_i-x_0\|-1)^2+
+      \sum_{1\le i<j\le m}(\|x_i-x_j\|-2)^2.
+\]
+In dimension \(p_0\), all minima consist of \(k\) equilateral triangles
+in pairwise orthogonal planes about the hub. All leaves have radius
+\[
+ r_\triangle=\frac{1+2\sqrt3+(m-3)\sqrt2}{m+1},\qquad
+ F_{p_0}^*=m(2m-1)-m(m+1)r_\triangle^2.
+\]
+The number of distinct labelled optimal distance matrices is
+\(m!/[6^k k!]\).
+\end{theorem}
+
+\section{A sharp inequality for the null-space projection}
+
+Write \(q=1/3\) and \(\beta=3-\sqrt6\). Let \(P\) be any orthogonal
+projection on \(\mathbb R^m\) of rank \(k\) satisfying \(P\mathbf1=\mathbf1\).
+The block projection \(P_\triangle\) has \(k\) diagonal blocks \(J_3/3\),
+where \(J_3\) is the all-ones matrix.
+
+\begin{lemma}
+\[
+ \sum_{i\ne j}\frac1{1-\beta P_{ij}}
+ \ \le\ \sum_{i\ne j}\frac1{1-\beta (P_\triangle)_{ij}} .
+\]
+Equality holds exactly for simultaneous permutations of the rows and columns
+of \(P_\triangle\).
+\end{lemma}
+
+\begin{proof}
+Put \(a_i=P_{ii}\), \(t_{ij}=P_{ij}\), \(\delta_i=a_i-q\),
+\(V=\sum_i\delta_i^2\), and
+\[
+ d_{ij}=\frac{a_i+a_j}{2}-t_{ij}
+        =\frac12\|P(e_i-e_j)\|^2,\qquad
+ W=\sum_{i\ne j}t_{ij}^2 d_{ij}.
+\]
+The projection identities give \(0\le a_i\le1\), \(0\le d_{ij}\le1\),
+\(t_{ij}\le1/2\) for \(i\ne j\), and
+\(\sum_{j\ne i}t_{ij}^2=a_i(1-a_i)\). The off-diagonal first moment is fixed
+at \(m-k\). Its second and third moments satisfy
+\[
+ \begin{aligned}
+ \sum_{i\ne j}t_{ij}^2 &=k-mq^2-V,\\
+ \sum_{i\ne j}t_{ij}^3 &=\sum_i(a_i^2-a_i^3)-W
+ \ \le\ m(q^2-q^3)+qV-W.
+ \end{aligned}
+\]
+For the last inequality, expansion about \(q=1/3\) cancels the
+quadratic term in \(a^2-a^3\). Also \(\sum_i\delta_i=0\) and
+\(-\delta_i^3\le q\delta_i^2\).
+
+The rational Hermite identity at the double nodes \(0,q\) is
+\[
+ \frac1{1-\beta t}
+ = 1+\beta t+b_2t^2+b_3t^3+
+ \frac{\beta^4}{(1-\beta q)^2}\frac{t^2(t-q)^2}{1-\beta t},
+\]
+where \(b_2=\beta^2(1-2\beta q)/(1-\beta q)^2\) and
+\(b_3=\beta^3/(1-\beta q)^2\). Set \(R=\beta b_3/(1-\beta/2)\).
+For the remainder, write \(t_{ij}-q=(\delta_i+\delta_j)/2-d_{ij}\).
+The inequality \((u-v)^2\le(17/4)u^2+(17/13)v^2\) gives
+\[
+ \sum_{i\ne j}t_{ij}^2(t_{ij}-q)^2
+ \ \le\ \frac{17}{16}V+\frac{17}{13}W.
+\]
+Indeed, the square of \((\delta_i+\delta_j)/2\) is at most
+\((\delta_i^2+\delta_j^2)/2\). Its weighted sum is at most \(V/4\) by the
+row-square identity. The other term uses \(d_{ij}^2\le d_{ij}\).
+
+The block projection has \(V=W=0\) and its remainder vanishes. The block
+sum minus the sum for \(P\) is therefore at least
+\[
+ \bigl(b_2-qb_3-\tfrac{17}{16}R\bigr)V+
+ \bigl(b_3-\tfrac{17}{13}R\bigr)W .
+\]
+Both coefficients are strictly positive. The first follows from
+\(\sqrt6>105/43\), using \(b_2/b_3-q=\sqrt6/3\). The second follows from
+\(\sqrt6>115/47\). Both inequalities follow by squaring positive numbers.
+Thus equality requires \(V=W=0\). Then all diagonal entries are \(q\),
+and \(t_{ij}\in\{0,q\}\) for \(i\ne j\). If \(P_{ij}=q\) the vectors
+\(Pe_i,Pe_j\) coincide. The row sum \(1\) forces each equivalence class
+of coincident projected vectors to have exactly three members.
+\end{proof}
+
+\section{Leaf distance sum and the free location of the hub}
+
+Translate the centroid of the leaves to zero and denote the centered leaf
+coordinates by the rows of \(Y\), with the hub at \(h\). Let
+\(A=\sum_i\|y_i\|^2=m\rho^2\), \(l_{ij}=\|y_i-y_j\|\), and
+\(L=\sum_{i<j}l_{ij}\). The kernel of \(YY^{\mathsf T}\) has dimension
+at least \(k\) and contains \(\mathbf1\). Take \(P\) to be the orthogonal
+projection on a \(k\)-dimensional subspace of this kernel containing
+\(\mathbf1\). Then
+\[
+ \sum_{i<j}l_{ij}^2=mA,\qquad
+ \sum_{i<j}P_{ij}l_{ij}^2=A.
+\]
+The second identity follows by expanding the squared distance, using
+\(P\mathbf1=\mathbf1\) and
+\(\operatorname{tr}(PYY^{\mathsf T})=0\).
+Weighted Cauchy--Schwarz and the lemma yield
+\[
+ L^2\le (m-\beta)A\sum_{i<j}\frac1{1-\beta P_{ij}}
+ \ \le\ (m-\beta)A\sum_{i<j}\frac1{1-\beta(P_\triangle)_{ij}}.
+\]
+At any common radius \(\rho>0\), the triangle configuration attains both
+bounds. Its distances are proportional to
+\((1-\beta (P_\triangle)_{ij})^{-1}\), since \(1-\beta/3=\sqrt{2/3}\).
+Consequently \(L\le \rho L_1\), where
+\[
+ L_1=m\sqrt3+\left(\binom m2-m\right)\sqrt2 .
+\]
+This compares arbitrary centered leaves of the same total squared norm.
+
+The hub contribution is at least
+\[
+ m\bigl(\sqrt{\rho^2+\|h\|^2}-1\bigr)^2
+ \ \ge\ m\bigl(\max\{\rho-1,0\}\bigr)^2 .
+\]
+The first step applies Cauchy--Schwarz to the sum of the \(m\) hub
+distances. Thus
+\[
+ F(X)\ge 4\binom m2 +m^2\rho^2-4\rho L_1
+                    +m\bigl(\max\{\rho-1,0\}\bigr)^2 .
+\]
+For \(\rho\ge1\) the right side is exactly the triangle-family stress at
+radius \(\rho\). Its unique optimal radius \(r_\triangle\) exceeds \(1\).
+For \(\rho\le1\) it decreases up to \(1\), because
+\(2L_1/m^2=[2\sqrt3+(m-3)\sqrt2]/m>1\).
+Consequently equality at the global minimum forces \(\rho=r_\triangle\)
+and \(h=0\). The lemma forces a triple partition, and Cauchy--Schwarz fixes
+the leaf-pair distances. The leaf Gram entries within each triple are
+\(-r_\triangle^2/2\) off diagonal. The entries across triples are zero.
+Each triple spans a plane, with the planes pairwise orthogonal.
+The labelled distance matrices correspond to partitions into unlabeled
+triples, giving \(m!/(6^k k!)\) matrices.
+
+\section{NEI and a strict improvement in the next dimension}
+
+Under the uniform distribution on labelled ground states, two chosen leaves
+lie in the same triple with probability \(u=2/(m-1)\). Their distance is
+\(\sqrt3\,r_\triangle\) in that case and \(\sqrt2\,r_\triangle\) otherwise.
+Hub distances do not vary. With \(\Delta=\sqrt3-\sqrt2\), the all-pair
+average of the variance divided by the squared mean is
+\[
+ I_{\rm gs}=\frac{m-1}{m+1}
+   \frac{u(1-u)\Delta^2}{(\sqrt2+u\Delta)^2}
+   =\frac{5-2\sqrt6}{m}+O(m^{-2}).
+\]
+For \(k\ge2\), move each triangle to height \(\varepsilon z_a\) in a new
+coordinate with \(\sum_a z_a=0\). At \(r_\triangle\), let
+\(c_h=1-1/r_\triangle\),
+\(c_s=1-2/(\sqrt3\,r_\triangle)\), and
+\(c_o=1-\sqrt2/r_\triangle\).
+The coefficient of \(\varepsilon^2\) is
+\[
+ 3(c_h+3kc_o)\sum_a z_a^2=9(c_o-c_s)\sum_a z_a^2<0
+\]
+for nonzero \(z\), by \(c_h+3c_s+3(k-1)c_o=0\).
+Thus \(F_{p_0+1}^*<F_{p_0}^*\) for \(m\ge6\).
+\end{document}

@@ -1,0 +1,167 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm,top=19mm,bottom=19mm]{geometry}
+\usepackage{fontspec,xeCJK,amsmath,amssymb,booktabs,graphicx,xcolor}
+\usepackage[hidelinks]{hyperref}
+\IfFontExistsTF{Malgun Gothic}{%
+  \setCJKmainfont{Malgun Gothic}%
+}{\IfFontExistsTF{Noto Sans CJK KR}{\setCJKmainfont{Noto Sans CJK KR}}{\setCJKmainfont{Apple SD Gothic Neo}}}
+\xeCJKsetup{CJKspace=true}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\renewcommand{\arraystretch}{1.15}
+\definecolor{accent}{HTML}{1960A3}
+\newcommand{\allpairs}{\sum_{i<j}}
+\newcommand{\nsub}{204}
+\newcommand{\nsubsoft}{68}
+\newcommand{\nsubbig}{15}
+\newcommand{\nsubbigsoft}{6}
+
+\begin{document}
+{\color{accent}\small Project NEI \enspace / \enspace Type C}
+
+{\LARGE\bfseries 지름길은 언제 접힘 방향을 더 무르게 하는가?\par}
+{\normalsize 정사각 격자, Type A 실측망, 무작위 기하 그래프의 크기별 비교\par}
+\vspace{4pt}
+
+최단거리가 줄면 고정된 평면 배치의 모든 평면 밖 방향에서 곡률이 증가하거나 그대로다.
+평면을 다시 최적화하면 이 부호 제약은 사라진다. 중앙 대각선을 넣은 정사각 격자에서는
+조사한 모든 크기에서 순곡률이 감소했다. Type A 실측망과 RGG에서는 지름길과 그래프에 따라
+순변화가 두 부호를 모두 가졌다.
+
+\section*{고정 배치에서 성립하는 부호 정리}
+
+충돌이 없는 평면 배치 $X$, 양의 최단거리 $d_{ij}$, 고정된 비음수 쌍 가중치 $q_{ij}$를 둔다.
+$r_{ij}(X)=\lVert x_i-x_j\rVert$, $v_{ij}=v_i-v_j$, $\lVert v\rVert_2=1$이다.
+Raw stress $F=\allpairs q_{ij}(r_{ij}-d_{ij})^2$에서 배치를 $[X,tv]$로 들어 올리면
+\begin{align}
+F([X,tv];D)&=F(X;D)+t^2 C(X,D;v)+O(t^4),\\
+C(X,D;v)&=\allpairs q_{ij}\left(1-\frac{d_{ij}}{r_{ij}(X)}\right)v_{ij}^{2}.
+\end{align}
+지름길을 넣으면 $D'\leq D$가 성립한다. 같은 $v$를 세 단계에서 유지하면
+\begin{align}
+A&=C(X,D';v)-C(X,D;v)
+=\allpairs q_{ij}\frac{d_{ij}-d'_{ij}}{r_{ij}(X)}v_{ij}^{2}\geq 0,\\
+R&=C(X',D';v)-C(X,D';v)
+=\allpairs q_{ij}d'_{ij}\left(\frac{1}{r_{ij}(X)}-\frac{1}{r_{ij}(X')}\right)v_{ij}^{2},\\
+\Delta C&=A+R.
+\end{align}
+고정 배치에서의 행렬 차이도 양의 준정부호다. $X'$에서 $R<-A$이면 같은 방향이 더
+무르게 된다. 이 조건은 $d'_{ij}=d_{ij}$인 쌍도 $r_{ij}$가 달라져 $R$에 기여할 수 있음을 보여준다.
+거리와 함께 $q_{ij}$를 갱신하는 목표함수에는 위의 부호 정리가 그대로 적용되지 않는다.
+
+\section*{정사각 격자의 정확한 크기 보정}
+
+열린 짝수 $L\times L$ 격자의 중앙 칸 맞은편 두 꼭짓점을 비용 $1\leq w<2$로 잇는다.
+기존 맨해튼 경로의 길이 2인 중앙 구간을 지름길로 대체할 수 있는 쌍은 서로 맞은편
+두 블록, 각각 $L^2/4$개 정점에서 하나씩 고르는 경우다. 이 $L^4/16$개 쌍만
+$(2-w)$만큼 짧아진다. 격자의 맨해튼 거리 제곱합을 사용하면
+\begin{equation}
+\eta=\frac{\lVert D'-D\rVert_F}{\lVert D\rVert_F}
+=\frac{(2-w)L^2/4}{\sqrt{L^4(L^2-1)/6+L^2(L^2-1)^2/9}},
+\qquad \lim_{L\to\infty} L\eta=(2-w)\frac{\sqrt{18/5}}{4}.
+\end{equation}
+$w=1$에서 $L=8,12,16,20,24,32,36$ 모두 $A>0$ 및 $\Delta C<0$였다.
+$L\Delta(C/N)$은 $-0.05180$에서 $-0.04662$로 변했다. $L\geq16$에서
+$|\Delta(C/N)|\propto L^{-1.04}$로 맞는다. $L\Delta(C/N)$의 $1/L$ 및 $1/L^2$ 보정으로
+얻은 절편은 각각 $-0.0453$, $-0.0463$이다. 이 두 수치는 중앙 대각선의 유한 크기 외삽이다.
+비용을 $w=1.25,1.5,1.75$로 높여도 일곱 크기 모두 순연화했다.
+
+$20\times20$에서 $w=1$이면 같은 모드의 $C/N$은
+$-0.03223\to-0.02550\to-0.03461$이다. 최단거리가 바뀐 쌍은 전체의 $12.53\%$이고,
+최단거리가 유지된 쌍은 재배열항 순감소분의 $47.0\%$를 차지했다.
+
+\newpage
+\section*{Type A 실측망에서의 재현과 반례}
+
+Type A 목록과 정점·간선 수가 일치한 17개 전체 망의 규모는 $N=113$--$2{,}113$이다.
+각 망에서 원래 2홉 떨어진 비간선 후보 최대 64개를 뽑고, 거리 단축 쌍 수의 중앙값에
+해당하는 후보를 선택했다. 이 선택은 곡률 계산 결과와 독립적이다. $w=1$에서
+5/17개가 순연화했고 12/17개가 순경화했다. 단축 쌍 수가 후보 중 약 90백분위인
+링크에서도 5/17개가 순연화했다. 작은 섭동 $w=1.5$의 중앙 후보에서는 6/17개였다.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+실측망 예시 & $N$ & $A/N$ & $(A+R)/N$\\
+\midrule
+eco-foodweb-baydry & 128 & $+6.41\times10^{-7}$ & $+1.92\times10^{-3}$\\
+eco-foodweb-baywet & 128 & $+1.03\times10^{-6}$ & $-1.08\times10^{-3}$\\
+fb-pages-food & 620 & $+2.95\times10^{-11}$ & $-9.43\times10^{-5}$\\
+socfb-Caltech36 & 762 & $+2.52\times10^{-9}$ & $-2.90\times10^{-4}$\\
+inf-euroroad & 1,039 & $+4.37\times10^{-5}$ & $-4.10\times10^{-5}$\\
+tech-routers-rf & 2,113 & $+1.13\times10^{-13}$ & $+2.05\times10^{-5}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+같은 원본 안에서 무작위 시작점의 너비 우선 탐색으로 연결 부분망을 만들었다.
+정점 32개부터 1,024개까지 일곱 크기에서 검산을 통과한 \nsub 개 중 \nsubsoft 개에서
+순연화했다. $N=1024$에서는 \nsubbig 개 중 \nsubbigsoft 개였다. 부분망은 같은 원본과
+정점을 공유하므로 이 비율은 표본 기술량이다. 거리 변화량을 $\eta=0.0025$로 맞출 수
+있었던 전체 망 10개에서도 순연화 2개, 순경화 8개가 나왔다.
+
+\section*{RGG의 크기별 부호와 진폭}
+
+단위 정사각형의 점을 이용해 MST에 가까운 점 쌍을 추가한 모형과, 가까운 쌍부터
+잇고 연결된 표본을 채택한 모형을 비교했다. 두 모형의 목표 평균 차수는
+$1.23\log N+0.26$으로 맞췄다. 별도로 평균 차수를 약 $4.67$로 고정한 MST 대조군을 만들었다.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$N$ & MST 기반 & 연결 조건 반경 & 고정 평균 차수 MST\\
+\midrule
+36    & 2/8 & 0/8 & 2/6\\
+64    & 3/8 & 5/8 & 0/6\\
+100   & 4/8 & 4/8 & 2/6\\
+196   & 1/8 & 1/8 & 2/6\\
+400   & 5/8 & 4/8 & 2/6\\
+625   & 5/8 & 3/8 & 2/6\\
+1,024 & 2/8 & 3/8 & 3/6\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+표는 $w=1$에서의 순연화 수다. 두 평균 차수 일치 모형을 합치면 42/112개였고,
+같은 그래프에서 $\eta=0.0025$로 맞추면 47/112개였다.
+MST 기반 및 연결 조건 반경 모형에서 $|\Delta(C/N)|$의 중앙값은 $N=36$의
+$5.82\times10^{-3}$ 및 $4.35\times10^{-3}$에서 $N=1024$의
+$2.44\times10^{-4}$ 및 $2.07\times10^{-4}$로 줄었다.
+각 크기에서 표본이 6--8개이므로 연화 확률의 크기 추세와 임계 지수에는 추가 표본이 필요하다.
+
+\newpage
+\section*{격자에서 실측망을 거쳐 RGG로}
+\noindent\begin{minipage}[t]{3.75in}
+\vspace{0pt}\includegraphics[width=\linewidth]{TypeC_Multiscale_Figure.pdf}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.35\linewidth}
+\vspace{0pt}\small
+\textbf{그림 1. 한 지름길을 넣었을 때 기존 접힘 방향의 곡률 변화.}
+
+\textbf{(a)} 파랑은 직접항, 주황은 재배열항, 검정은 두 항의 합이다.
+고정 비용 $w=1$에서 격자 한 변이 길어질수록 두 항의 크기는 대략 $1/L$로 줄어든다.
+
+\textbf{(b)} 채운 파란 점은 Type A 전체 망, 빈 주황 점은 연결 부분망이다.
+같은 $N=128$에서도 만의 두 먹이망은 서로 다른 부호를 보였다.
+
+\textbf{(c)} 파란 원은 MST 기반 RGG, 주황 사각형은 연결 조건 반경 RGG,
+빈 마름모는 평균 차수 고정 MST 대조군이다. 세로축은 각 크기에서 순연화한 표본의 비율이다.
+\end{minipage}
+
+\section*{수치 판정과 연구 범위}
+
+평면 $p=2$에서 단위 쌍 가중치의 raw stress를 최소화했다. 격자에서는 격자 좌표,
+그 밖에서는 고전적 MDS 좌표를 시작점으로 썼다. 원래 배치에서 평행이동과 미소 회전을
+제외한 최소 수직 고유모드 $v$를 고른 뒤, 새 거리를 적용한 평면은 원래 배치에서 시작해
+다시 최적화했다. 같은 $v$의 $C/N$과 새 배치 자체의 최저 고유값을 모두 기록했다.
+ENZYMES-g296에서는 같은 방향이 경화했다. 새 최저 고유값은 내려갔다.
+
+모든 비교에서 원래 최저 수직 곡률이 이미 음수였다. 관측된 순연화는 기존 접힘 불안정성이
+강해진 경우다. $p=2$ 평면 배치의 전역 최적성, 안정성의 새 영점 통과, 최적화 반복의
+NEI 증가율은 별도 검증 대상이다. USAir97은 모든 간선 비용을 1로 둔 Type A 위상의 대조군이다.
+공개 파일의 정점·간선 수가 Type A 기록과 달랐던 네 망은 전체 망과 부분망 모두에서 제외했다.
+데이터 출처는 \href{https://networkrepository.com/networks.php}{Network Repository}와
+기존 Type A 목록이다.
+\end{document}

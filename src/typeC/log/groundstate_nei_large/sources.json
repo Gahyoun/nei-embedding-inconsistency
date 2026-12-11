@@ -1,0 +1,233 @@
+[
+  {
+    "name": "ia-infect-hyper",
+    "source": "Type C catalog",
+    "type_a_n": 113,
+    "type_a_m": 2196,
+    "type_a_weight": "unit",
+    "loaded_n": 113,
+    "loaded_m": 2196,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "eco-foodweb-baydry",
+    "source": "Type C catalog",
+    "type_a_n": 128,
+    "type_a_m": 2106,
+    "type_a_weight": "unit",
+    "loaded_n": 128,
+    "loaded_m": 2106,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "eco-foodweb-baywet",
+    "source": "Type C catalog",
+    "type_a_n": 128,
+    "type_a_m": 2075,
+    "type_a_weight": "unit",
+    "loaded_n": 128,
+    "loaded_m": 2075,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "ia-radoslaw-email",
+    "source": "Type C catalog",
+    "type_a_n": 167,
+    "type_a_m": 3250,
+    "type_a_weight": "unit",
+    "loaded_n": 167,
+    "loaded_m": 3250,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "ENZYMES-g295",
+    "source": "Type C catalog",
+    "type_a_n": 123,
+    "type_a_m": 139,
+    "type_a_weight": "unit",
+    "loaded_n": 123,
+    "loaded_m": 139,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "ENZYMES-g296",
+    "source": "Type C catalog",
+    "type_a_n": 125,
+    "type_a_m": 141,
+    "type_a_weight": "unit",
+    "loaded_n": 125,
+    "loaded_m": 141,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "ENZYMES-g297",
+    "source": "Type C catalog",
+    "type_a_n": 121,
+    "type_a_m": 149,
+    "type_a_weight": "unit",
+    "loaded_n": 121,
+    "loaded_m": 149,
+    "used": true,
+    "source_sha256": null
+  },
+  {
+    "name": "ca-netscience",
+    "source": "https://nrvis.com/download/data/ca/ca-netscience.zip",
+    "type_a_n": 352,
+    "type_a_m": 707,
+    "type_a_weight": "unit",
+    "loaded_n": 379,
+    "loaded_m": 914,
+    "used": false,
+    "source_sha256": "8655448557667c2cf1ec456c1301c10e73c9dc60216c180e07f76a0f9b0a3cd8"
+  },
+  {
+    "name": "ca-GrQc",
+    "source": "https://nrvis.com/download/data/ca/ca-GrQc.zip",
+    "type_a_n": 4057,
+    "type_a_m": 13414,
+    "type_a_weight": "unit",
+    "loaded_n": 4158,
+    "loaded_m": 13422,
+    "used": false,
+    "source_sha256": "8e27388f036f9c1ba679f8993e5b8ec10abc4b2f7b5810a8eb596529db0d4fdd"
+  },
+  {
+    "name": "inf-USAir97",
+    "source": "https://nrvis.com/download/data/inf/inf-USAir97.zip",
+    "type_a_n": 332,
+    "type_a_m": 2126,
+    "type_a_weight": "w",
+    "loaded_n": 332,
+    "loaded_m": 2126,
+    "used": true,
+    "source_sha256": "6009c1fe189d6eb277d00c94fd6da218648f27d61e5497d9055edcd478da1a83"
+  },
+  {
+    "name": "inf-euroroad",
+    "source": "https://nrvis.com/download/data/inf/inf-euroroad.zip",
+    "type_a_n": 1039,
+    "type_a_m": 1305,
+    "type_a_weight": "unit",
+    "loaded_n": 1039,
+    "loaded_m": 1305,
+    "used": true,
+    "source_sha256": "849488dc393288b8115572b7a2006d06a205d4b428bff1811595c437255d40b2"
+  },
+  {
+    "name": "fb-pages-food",
+    "source": "https://nrvis.com/download/data/soc/fb-pages-food.zip",
+    "type_a_n": 620,
+    "type_a_m": 2091,
+    "type_a_weight": "unit",
+    "loaded_n": 620,
+    "loaded_m": 2091,
+    "used": true,
+    "source_sha256": "96f28fef7631b3329d7f4a6ef26e9023d22af18909e2b5ac2af309b201d1502e"
+  },
+  {
+    "name": "soc-hamsterster",
+    "source": "https://nrvis.com/download/data/soc/soc-hamsterster.zip",
+    "type_a_n": 2000,
+    "type_a_m": 16096,
+    "type_a_weight": "unit",
+    "loaded_n": 2000,
+    "loaded_m": 16097,
+    "used": false,
+    "source_sha256": "039e8525fa9de8ad040179da822a29edbbce8202371a46b5a99aece13a82d608"
+  },
+  {
+    "name": "bio-celegans",
+    "source": "https://nrvis.com/download/data/bio/bio-celegans.zip",
+    "type_a_n": 453,
+    "type_a_m": 2025,
+    "type_a_weight": "unit",
+    "loaded_n": 453,
+    "loaded_m": 2025,
+    "used": true,
+    "source_sha256": "e3eb2b8c8292f9066b8091d54e47e337cc3c536c6080d9b01c4ddb80d2a0d47d"
+  },
+  {
+    "name": "socfb-Caltech36",
+    "source": "https://nrvis.com/download/data/socfb/socfb-Caltech36.zip",
+    "type_a_n": 762,
+    "type_a_m": 16651,
+    "type_a_weight": "unit",
+    "loaded_n": 762,
+    "loaded_m": 16651,
+    "used": true,
+    "source_sha256": "43a5643428421e95106d624cdfc17d25c892b6c04f3136c1dafcc8edd6fe00c1"
+  },
+  {
+    "name": "ia-email-univ",
+    "source": "https://nrvis.com/download/data/ia/ia-email-univ.zip",
+    "type_a_n": 1133,
+    "type_a_m": 5451,
+    "type_a_weight": "unit",
+    "loaded_n": 1133,
+    "loaded_m": 5451,
+    "used": true,
+    "source_sha256": "910de7179ec2268952c655f5137ea01b3179d9ecae1be8d144eb98f822f3e7ae"
+  },
+  {
+    "name": "power-eris1176",
+    "source": "https://nrvis.com/download/data/power/power-eris1176.zip",
+    "type_a_n": 1174,
+    "type_a_m": 8687,
+    "type_a_weight": "unit",
+    "loaded_n": 1174,
+    "loaded_m": 8687,
+    "used": true,
+    "source_sha256": "9aa529c5a26d835b25098f816d65be9fa44c0702c45be9265163ef3bc524ee25"
+  },
+  {
+    "name": "tech-routers-rf",
+    "source": "https://nrvis.com/download/data/tech/tech-routers-rf.zip",
+    "type_a_n": 2113,
+    "type_a_m": 6632,
+    "type_a_weight": "unit",
+    "loaded_n": 2113,
+    "loaded_m": 6632,
+    "used": true,
+    "source_sha256": "9b230146200a0a6d31e26117598bfa2192fd838682799ad0ddc19bb714e406a1"
+  },
+  {
+    "name": "web-polblogs",
+    "source": "https://nrvis.com/download/data/web/web-polblogs.zip",
+    "type_a_n": 643,
+    "type_a_m": 2280,
+    "type_a_weight": "unit",
+    "loaded_n": 643,
+    "loaded_m": 2280,
+    "used": true,
+    "source_sha256": "1ca6593a381da95bad0bda1883fbb085992695f75c26a82486877d71c62a6d11"
+  },
+  {
+    "name": "bn-mouse-kasthuri-v4",
+    "source": "https://nrvis.com/download/data/bn/bn-mouse-kasthuri_graph_v4.zip",
+    "type_a_n": 987,
+    "type_a_m": 1535,
+    "type_a_weight": "unit",
+    "loaded_n": 987,
+    "loaded_m": 1536,
+    "used": false,
+    "source_sha256": "3433ed4816dec7d4332f46072e4719e59d69ac6c2bb3fda1d5f7541c911a9712"
+  },
+  {
+    "name": "bn-fly-drosophila-1",
+    "source": "https://nrvis.com/download/data/bn/bn-fly-drosophila_medulla_1.zip",
+    "type_a_n": 1770,
+    "type_a_m": 8905,
+    "type_a_weight": "unit",
+    "loaded_n": 1770,
+    "loaded_m": 8905,
+    "used": true,
+    "source_sha256": "b8d9aad2553762aa8ea5aee478d8030be56b3558d4c6fe5bdf5be5cb863c51e9"
+  }
+]

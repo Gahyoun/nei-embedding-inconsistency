@@ -8,4 +8,5 @@ pandas>=2.0
 matplotlib>=3.8
 openpyxl>=3.1
 threadpoolctl>=3.2
+mpmath>=1.3          # Type C interval checks (src/typeC/exact_1d)
 # optional: torch (GPU sweep, src/census/nei_gpu.py), numba (fastswitch.py)

@@ -1,0 +1,316 @@
+{
+  "wcrit": 2.0638377587133068,
+  "coefficients": {
+    "load": -1.6308287353778161,
+    "cubic": -27.12311797452147
+  },
+  "prefactors": {
+    "curvature": 9.405653638731565,
+    "barrier": 0.754043604350763
+  },
+  "fitted": {
+    "minimum_curvature": 0.4941292281163467,
+    "barrier": 1.5000029092735112
+  },
+  "points": [
+    {
+      "h": 0.01,
+      "w": 2.053837758713307,
+      "barrier": 0.0007554323215303352,
+      "minimum_curvature": 0.6440155255718737,
+      "saddle_curvature": -1.2391932908339836,
+      "curvature_asymptotic": 0.9405653638731565,
+      "barrier_asymptotic": 0.000754043604350763,
+      "minimum_transverse": -9.603310769862208
+    },
+    {
+      "h": 0.00618965818891261,
+      "w": 2.057648100524394,
+      "barrier": 0.0003676001877652222,
+      "minimum_curvature": 0.553579547581233,
+      "saddle_curvature": -0.9265572183111718,
+      "curvature_asymptotic": 0.7399839757266242,
+      "barrier_asymptotic": 0.0003671947478778387,
+      "minimum_transverse": -9.718576978653259
+    },
+    {
+      "h": 0.003831186849557293,
+      "w": 2.0600065718637497,
+      "barrier": 0.00017893173494450866,
+      "minimum_curvature": 0.46577544856763237,
+      "saddle_curvature": -0.6983504898499173,
+      "curvature_asymptotic": 0.5821778106705051,
+      "barrier_asymptotic": 0.00017881191762797436,
+      "minimum_transverse": -9.80557823340984
+    },
+    {
+      "h": 0.0023713737056616554,
+      "w": 2.061466385007645,
+      "barrier": 8.711124382329607e-05,
+      "minimum_curvature": 0.38561707494504094,
+      "saddle_curvature": -0.5302125847135797,
+      "curvature_asymptotic": 0.4580247875020405,
+      "barrier_asymptotic": 8.707559699745667e-05,
+      "minimum_transverse": -9.871740102032284
+    },
+    {
+      "h": 0.002,
+      "w": 2.061837758713307,
+      "barrier": 6.746691447749218e-05,
+      "minimum_curvature": 0.3594941873957837,
+      "saddle_curvature": -0.4815798523644306,
+      "curvature_asymptotic": 0.42063361818044054,
+      "barrier_asymptotic": 6.74437102930905e-05,
+      "minimum_transverse": -9.891271616138797
+    },
+    {
+      "h": 0.0014677992676220704,
+      "w": 2.0623699594456846,
+      "barrier": 4.241363866293312e-05,
+      "minimum_curvature": 0.31540726474076614,
+      "saddle_curvature": -0.40514622734455846,
+      "curvature_asymptotic": 0.3603481653219903,
+      "barrier_asymptotic": 4.240298797219158e-05,
+      "minimum_transverse": -9.922378072929948
+    },
+    {
+      "h": 0.0009085175756516871,
+      "w": 2.062929241137655,
+      "barrier": 2.065206972065333e-05,
+      "minimum_curvature": 0.25564350215828724,
+      "saddle_curvature": -0.31127886622112844,
+      "curvature_asymptotic": 0.28350168766869616,
+      "barrier_asymptotic": 2.0648878112455985e-05,
+      "minimum_transverse": -9.961344126594321
+    },
+    {
+      "h": 0.0005623413251903491,
+      "w": 2.0632754173881165,
+      "barrier": 1.0056291418651326e-05,
+      "minimum_curvature": 0.2057864655480156,
+      "saddle_curvature": -0.24025689304925316,
+      "curvature_asymptotic": 0.22304319723448904,
+      "barrier_asymptotic": 1.0055333071874244e-05,
+      "minimum_transverse": -9.99146255099813
+    },
+    {
+      "h": 0.0003480700588428413,
+      "w": 2.063489688654464,
+      "barrier": 4.8969088136341365e-06,
+      "minimum_curvature": 0.16479235021434027,
+      "saddle_curvature": -0.18614129269531243,
+      "curvature_asymptotic": 0.17547785426490894,
+      "barrier_asymptotic": 4.896620660729061e-06,
+      "minimum_transverse": -10.014826986403422
+    },
+    {
+      "h": 0.00021544346900318845,
+      "w": 2.0636223152443036,
+      "barrier": 2.384581968212508e-06,
+      "minimum_curvature": 0.13144097829458246,
+      "saddle_curvature": -0.1446601675669364,
+      "curvature_asymptotic": 0.13805611522437047,
+      "barrier_asymptotic": 2.384495244831263e-06,
+      "minimum_transverse": -10.033005109309476
+    },
+    {
+      "h": 0.0001333521432163324,
+      "w": 2.0637044065700905,
+      "barrier": 1.1611978632979675e-06,
+      "minimum_curvature": 0.10451999039441762,
+      "saddle_curvature": -0.11270409603112294,
+      "curvature_asymptotic": 0.10861479376236059,
+      "barrier_asymptotic": 1.1611717481452486e-06,
+      "minimum_transverse": -10.047181258117664
+    },
+    {
+      "h": 8.25404185268019e-05,
+      "w": 2.06375521829478,
+      "barrier": 5.654607975346143e-07,
+      "minimum_curvature": 0.0829174613588677,
+      "saddle_curvature": -0.08798386131746667,
+      "curvature_asymptotic": 0.0854520164127987,
+      "barrier_asymptotic": 5.654529324868112e-07,
+      "minimum_transverse": -10.058257044028705
+    },
+    {
+      "h": 5.108969774506935e-05,
+      "w": 2.0637866690155615,
+      "barrier": 2.7535958168023497e-07,
+      "minimum_curvature": 0.06566007857107477,
+      "saddle_curvature": -0.06879628176340616,
+      "curvature_asymptotic": 0.06722884476482496,
+      "barrier_asymptotic": 2.753572151308826e-07,
+      "minimum_transverse": -10.066923268577334
+    },
+    {
+      "h": 3.1622776601683795e-05,
+      "w": 2.063806135936705,
+      "barrier": 1.340907375503068e-07,
+      "minimum_curvature": 0.051920898389757206,
+      "saddle_curvature": -0.05386220614840151,
+      "curvature_asymptotic": 0.05289187731485737,
+      "barrier_asymptotic": 1.340900215888498e-07,
+      "minimum_transverse": -10.073712025061562
+    },
+    {
+      "h": 1.9573417814876617e-05,
+      "w": 2.0638181852954918,
+      "barrier": 6.529770577919733e-08,
+      "minimum_curvature": 0.04101137655099145,
+      "saddle_curvature": -0.042213019973028613,
+      "curvature_asymptotic": 0.0416123569529733,
+      "barrier_asymptotic": 6.529748596255939e-08,
+      "minimum_transverse": -10.079034931393842
+    },
+    {
+      "h": 1.2115276586285901e-05,
+      "w": 2.0638256434367204,
+      "barrier": 3.179781935589591e-08,
+      "minimum_curvature": 0.03236629097024215,
+      "saddle_curvature": -0.033110082602519346,
+      "curvature_asymptotic": 0.0327382641548868,
+      "barrier_asymptotic": 3.179775513874027e-08,
+      "minimum_transverse": -10.083211516368841
+    },
+    {
+      "h": 7.498942093324558e-06,
+      "w": 2.0638302597712133,
+      "barrier": 1.548450029669552e-08,
+      "minimum_curvature": 0.025526395173876552,
+      "saddle_curvature": -0.025986782680339562,
+      "curvature_asymptotic": 0.02575662659739255,
+      "barrier_asymptotic": 1.5484474125742425e-08,
+      "minimum_transverse": -10.086490513696214
+    },
+    {
+      "h": 4.641588833612782e-06,
+      "w": 2.063833117124473,
+      "barrier": 7.540443760985086e-09,
+      "minimum_curvature": 0.020121364989771268,
+      "saddle_curvature": -0.020406331381216065,
+      "curvature_asymptotic": 0.0202638664817079,
+      "barrier_asymptotic": 7.540436043507637e-09,
+      "minimum_transverse": -10.089065977584857
+    },
+    {
+      "h": 2.8729848333536687e-06,
+      "w": 2.0638348857284736,
+      "barrier": 3.6719532406722057e-09,
+      "minimum_curvature": 0.015854269972497642,
+      "saddle_curvature": -0.01603065529883873,
+      "curvature_asymptotic": 0.015942471473731512,
+      "barrier_asymptotic": 3.671947478778391e-09,
+      "minimum_transverse": -10.091089570234338
+    },
+    {
+      "h": 1.778279410038923e-06,
+      "w": 2.063835980433897,
+      "barrier": 1.7881216463143867e-09,
+      "minimum_curvature": 0.012488048092366734,
+      "saddle_curvature": -0.012597224912319559,
+      "curvature_asymptotic": 0.012542640710753497,
+      "barrier_asymptotic": 1.78811917627974e-09,
+      "minimum_transverse": -10.09267998833654
+    },
+    {
+      "h": 1.1006941712522102e-06,
+      "w": 2.0638366580191354,
+      "barrier": 8.707532232812853e-10,
+      "minimum_curvature": 0.009834054559013955,
+      "saddle_curvature": -0.009901631408541924,
+      "curvature_asymptotic": 0.009867844910888783,
+      "barrier_asymptotic": 8.707559699745675e-10,
+      "minimum_transverse": -10.093930231310217
+    },
+    {
+      "h": 6.812920690579608e-07,
+      "w": 2.063837077421238,
+      "barrier": 4.240293064091695e-10,
+      "minimum_curvature": 0.00774255119154744,
+      "saddle_curvature": -0.007784378996839157,
+      "curvature_asymptotic": 0.007763465878590397,
+      "barrier_asymptotic": 4.24029879721915e-10,
+      "minimum_transverse": -10.094913228334528
+    },
+    {
+      "h": 4.2169650342858225e-07,
+      "w": 2.0638373370168033,
+      "barrier": 2.064893516640541e-10,
+      "minimum_curvature": 0.006094913525057103,
+      "saddle_curvature": -0.006120803519334614,
+      "curvature_asymptotic": 0.006107858705960233,
+      "barrier_asymptotic": 2.0648878112455974e-10,
+      "minimum_transverse": -10.095686209183116
+    },
+    {
+      "h": 2.6101572156825384e-07,
+      "w": 2.0638374976975853,
+      "barrier": 1.0055615060436331e-10,
+      "minimum_curvature": 0.004797307644874663,
+      "saddle_curvature": -0.004813332692414841,
+      "curvature_asymptotic": 0.004805320014976068,
+      "barrier_asymptotic": 1.0055333071874253e-10,
+      "minimum_transverse": -10.096294108277455
+    },
+    {
+      "h": 1.615598098439873e-07,
+      "w": 2.063837597153497,
+      "barrier": 4.896848399742428e-11,
+      "minimum_curvature": 0.003775596684914049,
+      "saddle_curvature": -0.0037855156563398125,
+      "curvature_asymptotic": 0.0037805557656067895,
+      "barrier_asymptotic": 4.8966206607290525e-11,
+      "minimum_transverse": -10.096772221335113
+    },
+    {
+      "h": 1e-07,
+      "w": 2.063837658713307,
+      "barrier": 2.3839680985927753e-11,
+      "minimum_curvature": 0.0029712596827432174,
+      "saddle_curvature": -0.002977399179820621,
+      "curvature_asymptotic": 0.0029743288381042254,
+      "barrier_asymptotic": 2.3844952448312622e-11,
+      "minimum_transverse": -10.097148282370734
+    }
+  ],
+  "connections_and_lift": {
+    "h": 0.002,
+    "w": 2.061837758713307,
+    "old_F": 25.337797825321474,
+    "new_F": 50.58823789549042,
+    "saddle_F": 50.58830536240489,
+    "old_to_saddle": 25.250507537083415,
+    "new_to_saddle": 6.746691447749218e-05,
+    "downhill_connections": [
+      {
+        "side": -1,
+        "nearest": "new minimum",
+        "rms": {
+          "old minimum": 0.6257464616428059,
+          "new minimum": 1.0460181507593804e-09
+        },
+        "stop_time": 200.0,
+        "gradient": 2.9107379586473803e-08,
+        "energy": 50.58823789549041
+      },
+      {
+        "side": 1,
+        "nearest": "old minimum",
+        "rms": {
+          "old minimum": 3.5246676926536213e-09,
+          "new minimum": 0.6257464606204324
+        },
+        "stop_time": 200.0,
+        "gradient": 6.632792731720016e-08,
+        "energy": 25.337797825321477
+      }
+    ],
+    "minimum_transverse": -9.891271616138797,
+    "lifted_F": 50.584286114622316,
+    "relaxed_3d_F": 15.370326182391407,
+    "native_3d_F": 15.370326182391393,
+    "relaxed_3d_pair_rms": 1.3687268799522571e-08,
+    "native_3d_nei": 3.824223504869453e-17
+  }
+}

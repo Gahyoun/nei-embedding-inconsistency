@@ -10,5 +10,6 @@ dependencies:
   - matplotlib
   - openpyxl
   - threadpoolctl
+  - mpmath
   - numba
   - graph-tool        # nested SBM partitions (src/nulls/t3_partition*.py)
