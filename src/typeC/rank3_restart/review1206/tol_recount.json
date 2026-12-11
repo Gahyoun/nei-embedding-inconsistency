@@ -1,0 +1,75 @@
+{
+ "cells": 196,
+ "scan": [
+  {
+   "tau": 1e-30,
+   "old": 61,
+   "new": 64
+  },
+  {
+   "tau": 1e-25,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 1e-20,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 1e-16,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 1e-12,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 1e-08,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 1e-06,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 1e-05,
+   "old": 156,
+   "new": 69
+  },
+  {
+   "tau": 0.0001,
+   "old": 164,
+   "new": 69
+  },
+  {
+   "tau": 0.001,
+   "old": 185,
+   "new": 113
+  },
+  {
+   "tau": 0.01,
+   "old": 196,
+   "new": 196
+  }
+ ],
+ "zero_iff_share1": {
+  "old": true,
+  "new": true
+ },
+ "transitions": {
+  "zero_zero": 65,
+  "zero_to_pos": 91,
+  "pos_to_zero": 4,
+  "pos_pos": 36
+ },
+ "zero_to_pos_new_share": {
+  "median": 0.975,
+  "min": 0.9083333333333333
+ },
+ "zero_to_pos_new_nei_median": 0.001903986147381971
+}

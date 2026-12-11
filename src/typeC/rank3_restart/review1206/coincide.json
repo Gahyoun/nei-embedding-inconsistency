@@ -1,0 +1,26 @@
+{
+ "85,6": {
+  "nan": 0,
+  "zero_hit": 0,
+  "rmin_lt_1e6": 0,
+  "rmin_lt_1e3": 0,
+  "rmin_median": 1.0000527412848323,
+  "not_converged": 120
+ },
+ "75,16": {
+  "nan": 0,
+  "zero_hit": 0,
+  "rmin_lt_1e6": 0,
+  "rmin_lt_1e3": 0,
+  "rmin_median": 1.0001906450395186,
+  "not_converged": 120
+ },
+ "97,18": {
+  "nan": 0,
+  "zero_hit": 0,
+  "rmin_lt_1e6": 0,
+  "rmin_lt_1e3": 0,
+  "rmin_median": 1.0001330476409735,
+  "not_converged": 120
+ }
+}

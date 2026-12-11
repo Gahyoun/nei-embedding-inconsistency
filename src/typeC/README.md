@@ -23,6 +23,7 @@ carried for that section.
 | 2f. lattice rank and planar gap | `projection_audit/` | `typec_projection_audit.py --output . --verify-only` |
 | 2g. paper A networks under four nulls | `typeA_nonroad/` | see `README.txt`; needs `src/nulls` and `figures/typeB` on `PYTHONPATH` |
 | 3′. Landau coefficients | `landau/` | `landau.py`, `direct.py` |
+| rank-3 restart survey ($n\le100$, $p=2$–$5$) and solver dependence ($n=75,85,97$) | `rank3_restart/` | see its `README.md` |
 
 ### `schematic/`: census, exact enumeration, restart convergence
 
@@ -70,8 +71,7 @@ text; their READMEs state scope and status.
 
 ## Not included
 
-- The $p=2$ rank-3 restart survey ($n\le97$) and its solver-dependence recomputation
-  ($n=75,85,97$, 251 cells): their scripts depend on modules that were not part of the page
-  downloads.
 - Terminal coordinates, PDFs and PNGs. The few `.npz`/`.npy` files that scripts read as input
   are included.
+- The wheel rim certificates (`w4_rim.py`, `w_cert.py`) of the review checks, which depend on a
+  module outside the page downloads.

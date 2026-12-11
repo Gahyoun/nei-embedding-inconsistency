@@ -244,3 +244,39 @@ src/typeC/weighted_stress/pet.py,typec.html:typec-weighted-stress.zip/typec-weig
 src/typeC/weighted_stress/zig.py,typec.html:typec-weighted-stress.zip/typec-weighted-stress/zig.py,6596dfcf5a2799e4d6c7971363f00d76,no
 src/typeC/weighted_stress/zig2.py,typec.html:typec-weighted-stress.zip/typec-weighted-stress/zig2.py,3f9c1cee4d80591fe971ac27cb10f9e7,no
 src/typeC/weighted_stress/zignei.py,typec.html:typec-weighted-stress.zip/typec-weighted-stress/zignei.py,109d67951d7722d1e262befef4eb9433,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/add_small_n.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/add_small_n.py,2f411afba83e088a81a11b55548f5aea,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/decay/decay_decomposition.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/decay/decay_decomposition.py,3d7f61e455b0cec4f68b4820d24e9867,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/decay/fig_decay.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/decay/fig_decay.py,6a21b7603c492e6acab7dbf8cbf9ca0f,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/decay/fig_pre_core.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/decay/fig_pre_core.py,207cd34952f7055bbd652eb37ea24e83,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/extend_survey.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/extend_survey.py,18693bb2bfd8b39bbc97dc0fe08e4e03,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/fig_mirror.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/fig_mirror.py,2ab2bf18f07f26a312a8ab1a35b6e247,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/fig_survey.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/fig_survey.py,8105f6d6a7415621815a3490c6ef1980,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/fix_k1_n75.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/fix_k1_n75.py,e7a1c58c47045c6e704c0b0948c557d9,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/interval_rank3.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/interval_rank3.py,be86ad3f8c247b0e293b3de9ae7f0389,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/interval_verify.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/interval_verify.py,2d8db18f8de4f6781ce3c9f786540a46,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/rank3_shape/angle_sweep.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/rank3_shape/angle_sweep.py,dfba3e0d1c6ae171ad0a6fb59991c8ba,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/rank3_shape/fig_shape.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/rank3_shape/fig_shape.py,9f94c5c564891450458bd4fa5a25e8f3,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/rank3_shape/shape.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/rank3_shape/shape.py,ab11d945d93c0c0b3455f9dc004ab54b,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/restarts_p2p5.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/restarts_p2p5.py,9384888d957a41333eb4d6d2f01bfe4d,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/run_full.sh,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/run_full.sh,586e49340df62eb67a0535692798e7e8,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/run_k1.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/run_k1.py,6f19a307b2a2487f00cfcea761898139,no
+src/typeC/rank3_restart/NEI-typeC-p1p5-review-2026-11-27/survey_full.py,drive:Project-HONE/NEI-typeC-p1p5-review-2026-11-27/survey_full.py,7079e336e5ad5ba97bdefeab150e7261,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/aggregate.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/aggregate.py,c633fa38546f0685f69eac3854e7721f,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/analyze.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/analyze.py,91addbfcc4b9dd74081c0c75d8d2b350,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/census_nei.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/census_nei.py,501688412cc8a353af235469ba7a450c,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/fig_rigid.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/fig_rigid.py,cb967d3cb99d64d13c64ec7c9ddf8e71,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/fig_seeds.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/fig_seeds.py,0a6f35d338071568fa0aa31af45fa253,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/polish.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/polish.py,1c941b3377108ab157e106e3e7a66aae,no
+src/typeC/rank3_restart/NEI-typeC-rigid-2026-11-27/run_terminals.py,local:typec_ext/src/NEI-typeC-rigid-2026-11-27/run_terminals.py,9f423c1286f549e14605b164ff46593b,no
+src/typeC/rank3_restart/NEI-typeC-twoblock-2026-11-27/toy2.py,local:typec_ext/src/NEI-typeC-twoblock-2026-11-27/toy2.py,0d1afd7fe0c7a65fe5540ce662f479db,no
+src/typeC/rank3_restart/NEI-typeC-twoblock-2026-11-27/wbridge.py,local:typec_ext/src/NEI-typeC-twoblock-2026-11-27/wbridge.py,3d87ba020dc45e4e37353529b0eef6a2,no
+src/typeC/rank3_restart/review1206/audit2.py,local:typec_ext/review1206/audit2.py,719ec7b9149485ee4432823b95c10ff8,paths only
+src/typeC/rank3_restart/review1206/coincide.py,local:typec_ext/review1206/coincide.py,92221203646b11eca47a326b8c72890c,paths only
+src/typeC/rank3_restart/review1206/compare_solvers.py,local:typec_ext/review1206/compare_solvers.py,b0cd68edb4641c6fd3b64b9c0203a932,paths only
+src/typeC/rank3_restart/review1206/mu2_exact.py,local:typec_ext/review1206/mu2_exact.py,3c4a257a16f8a0c0f48b991ce324c319,no
+src/typeC/rank3_restart/review1206/rerun55.py,local:typec_ext/review1206/rerun55.py,b34cde47d8749873ce0881620e372dc0,paths only
+src/typeC/rank3_restart/review1206/rerun_sizes.py,local:typec_ext/review1206/rerun_sizes.py,8d89972295dc1a89580667386f984e42,paths only
+src/typeC/rank3_restart/review1206/ring2chord.py,local:typec_ext/review1206/ring2chord.py,f135c565d7b9b411dda6f93b04573833,paths only
+src/typeC/rank3_restart/review1206/ring2chord_p2.py,local:typec_ext/review1206/ring2chord_p2.py,45e7f5b60a5ac24acb393a7250946cf3,no
+src/typeC/rank3_restart/review1206/tol_recount.py,new (this repository),568562d58d458be7fb92e4bfc4384e22,new
+src/typeC/rank3_restart/review1206/wheel_planar_limit.py,local:typec_ext/review1206/wheel_planar_limit.py,ce5e1b9d25dc2407de523a774426e8c4,no
