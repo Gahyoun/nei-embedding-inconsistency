@@ -47,6 +47,16 @@ the exact $C_{14}$ enumeration alone took 2.7 h on 10 cores. Archived outputs ar
 `exact1d.json`. `fig_schematic.py` reads only these files and reproduces the archived figures
 pixel for pixel.
 
+### Solver dependence of terminal NEI
+
+At $n=75,85,97$ (196 cells with 120 valid restarts in both solvers) the guarded solver lowers the
+number of cells with terminal NEI $=0$ from 156 to 69, with the lowest stress unchanged to $10^{-14}$.
+The zero threshold $\tau$ is the only tolerance in this count, and both numbers are flat for
+$\tau=10^{-25}$–$10^{-5}$. In both solvers NEI $=0$ holds exactly when all 120 restarts reach the ground
+state; 91 cells move from 0 to positive (guarded arrival share median 0.975), 4 the other way. The
+change comes from endpoints that reach a different basin, not from the threshold. Script and table:
+`rank3_restart/review1206/tol_recount.py`, `tol_recount.json`, and `rank3_restart/README.md`.
+
 ## Research log (`log/`)
 
 Studies from the log panel of the Type C page. Some are earlier versions of results in the main

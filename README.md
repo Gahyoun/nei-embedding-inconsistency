@@ -135,6 +135,7 @@ In `geomean_contrast_60.csv` their stored terminals predate that rerun (column `
   therefore ran one edge short (two for rt-lolgop); the supplemental material of paper A documents the effect, and
   `nei_sweep_v2.py` is kept unchanged so that the archived runs remain reproducible.
 - Comments in some scripts are in Korean.
+- Type C: terminal NEI depends on solver details. At $n=75,85,97$ a collision-guarded solver lowers the cells with terminal NEI $=0$ from 156 to 69 at unchanged lowest stress; the count is flat for zero thresholds $10^{-25}$–$10^{-5}$, so the change is in the endpoints, not the threshold (`src/typeC/rank3_restart/review1206/tol_recount.py`).
 - Finite-run mixing of the switch chains is not certified; the supplemental material of paper A reports the audits.
 
 ## License and citation
