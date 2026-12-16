@@ -3,7 +3,7 @@
 Code and derived data for two manuscripts by Gahyoun Gim and Sang Hoon Lee
 (Gyeongsang National University):
 
-- **A:** *Network embedding inconsistency isolates structural information beyond density, degrees, and modules*, [arXiv:2612.00875](https://arxiv.org/abs/2612.00875)
+- **A:** *Network embedding inconsistency distills structural information beyond density, degrees, and modules*, [arXiv:2612.00875](https://arxiv.org/abs/2612.00875)
 - **B:** *The stress landscape behind the reproducibility of network embeddings*, [arXiv:2612.14982](https://arxiv.org/abs/2612.14982)
 
 and reproduction code for **Type C** (in preparation): exact ground states of raw stress, the ground-state NEI and the dimension gain it certifies, and restart sampling (`src/typeC/README.md`).
